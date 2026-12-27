@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-31-1800-charon-charun-faehrmann-oder-daemon@kunst-und-kultur-
+ muenchen
+DTSTAMP:20270331T160000Z
+DTSTART:20270331T160000Z
+DTEND:20270331T170000Z
+SUMMARY:Charon – Charun – Fährmann oder Dämon?
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Dennis Joch\nNur Museumseintritt\nhttps://www.antike-am-k
+ oenigsplatz.mwn.de/event/charon-charun-faehrmann-oder-daemon/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/charon-charun-faehrma
+ nn-oder-daemon/
+END:VEVENT
+END:VCALENDAR

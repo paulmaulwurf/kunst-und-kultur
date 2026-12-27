@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-1100-saiten-pfeifen-himmelsklang-musikinstrumente-in-bi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270103T100000Z
+DTSTART:20270103T100000Z
+DTEND:20270103T110000Z
+SUMMARY:Saiten\, Pfeifen\, Himmelsklang: Musikinstrumente in Bild und Kun
+ stwerk
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Marlies Lüpke M.A.\nNur Museumseintritt\nhttps://www.bay
+ erisches-nationalmuseum.de/veranstaltungen/saiten-pfeifen-himmelsklang
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/saiten-pfei
+ fen-himmelsklang
+END:VEVENT
+END:VCALENDAR

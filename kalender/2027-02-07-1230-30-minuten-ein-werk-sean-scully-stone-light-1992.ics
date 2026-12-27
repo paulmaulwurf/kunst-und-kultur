@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-1230-30-minuten-ein-werk-sean-scully-stone-light-1992@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270207T113000Z
+DTSTART:20270207T113000Z
+DTEND:20270207T120000Z
+SUMMARY:30 Minuten - ein Werk: Sean Scully\, Stone Light\, 1992
+LOCATION:Pinakothek der Moderne\, Barer Straße 40\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-02-07&event=938
+URL:https://www.pinakothek.de/de/programm?date=2027-02-07&event=938
+END:VEVENT
+END:VCALENDAR

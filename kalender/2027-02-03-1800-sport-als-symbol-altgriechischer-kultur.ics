@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-03-1800-sport-als-symbol-altgriechischer-kultur@kunst-und-kul
+ tur-muenchen
+DTSTAMP:20270203T170000Z
+DTSTART:20270203T170000Z
+DTEND:20270203T180000Z
+SUMMARY:Sport als Symbol altgriechischer Kultur
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Martin Schulz\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/sport-als-symbol-altgriechischer-kultur/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/sport-als-symbol-altg
+ riechischer-kultur/
+END:VEVENT
+END:VCALENDAR

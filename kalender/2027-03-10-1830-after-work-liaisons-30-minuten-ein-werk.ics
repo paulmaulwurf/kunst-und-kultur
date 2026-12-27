@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-10-1830-after-work-liaisons-30-minuten-ein-werk@kunst-und-kul
+ tur-muenchen
+DTSTAMP:20270310T173000Z
+DTSTART:20270310T173000Z
+DTEND:20270310T180000Z
+SUMMARY:After Work Liaisons: 30 Minuten\, ein Werk
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-03-10&event=1551
+URL:https://www.pinakothek.de/de/programm?date=2027-03-10&event=1551
+END:VEVENT
+END:VCALENDAR

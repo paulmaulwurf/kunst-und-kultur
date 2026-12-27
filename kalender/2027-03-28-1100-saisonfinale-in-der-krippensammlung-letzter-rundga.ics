@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-28-1100-saisonfinale-in-der-krippensammlung-letzter-rundga@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270328T090000Z
+DTSTART:20270328T090000Z
+DTEND:20270328T100000Z
+SUMMARY:Saisonfinale in der Krippensammlung: Letzter Rundgang
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Thomas Schindler\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/saisonfinale-in-der-krippens
+ ammlung
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/saisonfinal
+ e-in-der-krippensammlung
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-1200-30-minuten-ein-werk-peter-paul-rubens-mit-jan-wild@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270102T110000Z
+DTSTART:20270102T110000Z
+DTEND:20270102T113000Z
+SUMMARY:30 Minuten ein Werk: Peter Paul Rubens mit Jan Wildens\, Raub der
+  Töchter des Leukippos\, um 1618
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Alina Langer\nNur Museumseintritt\nhttps://www.pinakothek
+ .de/de/programm?date=2027-01-02&event=994
+URL:https://www.pinakothek.de/de/programm?date=2027-01-02&event=994
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-26-1815-vortrag-von-aegypten-nach-schottland-und-nach-chin@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270126T171500Z
+DTSTART:20270126T171500Z
+DTEND:20270126T181500Z
+SUMMARY:Vortrag: Von Ägypten nach Schottland und nach China
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:Mit Prof. Dr. Regine Schulz\n4 €\nEnde nicht angegeben\nReg
+ ine Schulz war Direktorin des Roemer- und Pelizaeus-Museums in Hildeshei
+ m. Es geht um eine Sammlung\, die jahrzehntelang kaum zu sehen war.\nhtt
+ ps://smaek.de/veranstaltungen/von-aegypten-nach-schottland-und-nach-chin
+ a/
+URL:https://smaek.de/veranstaltungen/von-aegypten-nach-schottland-und-nac
+ h-china/
+END:VEVENT
+END:VCALENDAR

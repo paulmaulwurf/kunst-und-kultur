@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-1800-eine-familie-regiert-rom-das-iulisch-claudische-ka@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270204T170000Z
+DTSTART:20270204T170000Z
+DTEND:20270204T180000Z
+SUMMARY:Eine Familie regiert Rom. Das iulisch-claudische Kaiserhaus
+LOCATION:Glyptothek\, Königsplatz 3\, 80333 München
+DESCRIPTION:Mit Florian Knauß\nNur Museumseintritt\nDirektor Florian Kna
+ uß führt selbst durch die Porträts der ersten römischen Kaiserfamili
+ e.\nhttps://www.antike-am-koenigsplatz.mwn.de/event/eine-familie-regiert
+ -rom-das-iulisch-claudische-kaiserhaus/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/eine-familie-regiert-
+ rom-das-iulisch-claudische-kaiserhaus/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-06-1900-wohnen-leben-speisen-kleinfunde-und-keramik-aus-de@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270406T170000Z
+DTSTART:20270406T170000Z
+DTEND:20270406T180000Z
+SUMMARY:Wohnen\, Leben\, Speisen – Kleinfunde und Keramik aus den häus
+ lichen Kontexten in Meninx
+LOCATION:Abgussmuseum\, Katharina-von-Bora-Straße 10\, 80333 München
+DESCRIPTION:Mit Francesca Chessari\, Berglind Hatje\, Aleksandra Kruglova
+  und Karin Mansel\nEintritt frei\nEnde nicht angegeben\nhttps://www.abgu
+ ssmuseum.de/de/veranstaltungen#:~:text=Wohnen%2C%20Leben%2C%20Speisen
+URL:https://www.abgussmuseum.de/de/veranstaltungen#:~:text=Wohnen%2C%20Le
+ ben%2C%20Speisen
+END:VEVENT
+END:VCALENDAR

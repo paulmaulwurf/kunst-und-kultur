@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-28-1100-muenchner-koepfe-eine-stadtgeschichte-in-portraets@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270228T100000Z
+DTSTART:20270228T100000Z
+DTEND:20270228T110000Z
+SUMMARY:Münchner Köpfe: Eine Stadtgeschichte in Porträts
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Christiane Greska\nNur Museumseintritt\nhttps://www.b
+ ayerisches-nationalmuseum.de/veranstaltungen/m%C3%BCnchner-k%C3%B6pfe
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/m%C3%BCnchn
+ er-k%C3%B6pfe
+END:VEVENT
+END:VCALENDAR

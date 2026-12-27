@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-1800-kykladen-kreta-mykene-fruehe-hochkulturen-in-griec@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270113T170000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T180000Z
+SUMMARY:Kykladen\, Kreta\, Mykene. Frühe Hochkulturen in Griechenland
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Florian Knauß\nNur Museumseintritt\nhttps://www.antike-a
+ m-koenigsplatz.mwn.de/event/kykladen-kreta-mykene-fruehe-hochkulturen-in
+ -griechenland/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/kykladen-kreta-mykene
+ -fruehe-hochkulturen-in-griechenland/
+END:VEVENT
+END:VCALENDAR

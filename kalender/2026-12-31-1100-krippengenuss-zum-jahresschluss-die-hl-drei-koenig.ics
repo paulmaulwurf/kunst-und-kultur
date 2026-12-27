@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-31-1100-krippengenuss-zum-jahresschluss-die-hl-drei-koenig@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20261231T100000Z
+DTSTART:20261231T100000Z
+DTEND:20261231T110000Z
+SUMMARY:Krippengenuss zum Jahresschluss: Die Hl. drei Könige kommen noch
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Thomas Schindler\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/krippengenuss-zum-jahresschl
+ uss
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/krippengenu
+ ss-zum-jahresschluss
+END:VEVENT
+END:VCALENDAR

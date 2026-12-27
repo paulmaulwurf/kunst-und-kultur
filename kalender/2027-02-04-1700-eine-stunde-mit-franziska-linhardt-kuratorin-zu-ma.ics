@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-1700-eine-stunde-mit-franziska-linhardt-kuratorin-zu-ma@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270204T160000Z
+DTSTART:20270204T160000Z
+DTEND:20270204T170000Z
+SUMMARY:Eine Stunde mit … Franziska Linhardt\, Kuratorin\, zu Martine S
+ yms
+LOCATION:Museum Brandhorst\, Theresienstraße 35A\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-02-04&event=1617
+URL:https://www.pinakothek.de/de/programm?date=2027-02-04&event=1617
+END:VEVENT
+END:VCALENDAR

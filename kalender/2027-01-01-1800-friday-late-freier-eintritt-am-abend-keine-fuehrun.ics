@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-01-1800-friday-late-freier-eintritt-am-abend-keine-fuehrun@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270101T170000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T210000Z
+SUMMARY:Friday Late: freier Eintritt am Abend (keine Führung)
+LOCATION:Villa Stuck\, Prinzregentenstraße 60\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.villastuck.de/kalender/detail/frid
+ ay-late-1246
+URL:https://www.villastuck.de/kalender/detail/friday-late-1246
+END:VEVENT
+END:VCALENDAR

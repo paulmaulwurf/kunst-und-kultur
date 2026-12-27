@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-1900-bilder-in-stein-zu-den-neu-entdeckten-statuen-aus@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270309T180000Z
+DTSTART:20270309T180000Z
+DTEND:20270309T190000Z
+SUMMARY:Bilder in Stein – Zu den neu entdeckten Statuen aus Meninx
+LOCATION:Abgussmuseum\, Katharina-von-Bora-Straße 10\, 80333 München
+DESCRIPTION:Mit Ronja Gruber\, Lea Hermannstädter\, Martin Kovacs und La
+ ura Zinn\nEintritt frei\nEnde nicht angegeben\nhttps://www.abgussmuseum.
+ de/de/veranstaltungen#:~:text=Bilder%20in%20Stein
+URL:https://www.abgussmuseum.de/de/veranstaltungen#:~:text=Bilder%20in%20
+ Stein
+END:VEVENT
+END:VCALENDAR

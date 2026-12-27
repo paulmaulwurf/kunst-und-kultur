@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-1230-30-minuten-ein-werk-kl-ra-hosnedlov-untitled-from@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270110T113000Z
+DTSTART:20270110T113000Z
+DTEND:20270110T120000Z
+SUMMARY:30 Minuten - ein Werk: Klára Hosnedlová\, Untitled (from the se
+ ries GROWTH)\, 2023
+LOCATION:Pinakothek der Moderne\, Barer Straße 40\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-01-10&event=938
+URL:https://www.pinakothek.de/de/programm?date=2027-01-10&event=938
+END:VEVENT
+END:VCALENDAR

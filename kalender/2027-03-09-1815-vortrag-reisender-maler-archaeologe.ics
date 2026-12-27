@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-1815-vortrag-reisender-maler-archaeologe@kunst-und-kultur-
+ muenchen
+DTSTAMP:20270309T171500Z
+DTSTART:20270309T171500Z
+DTEND:20270309T181500Z
+SUMMARY:Vortrag: Reisender\, Maler\, Archäologe
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:Mit Dr. Mélanie Flossmann\n4 €\nEnde nicht angegeben\nhttp
+ s://smaek.de/veranstaltungen/reisender-maler-archaeologe/
+URL:https://smaek.de/veranstaltungen/reisender-maler-archaeologe/
+END:VEVENT
+END:VCALENDAR

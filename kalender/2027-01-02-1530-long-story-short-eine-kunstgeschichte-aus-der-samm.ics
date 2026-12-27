@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-1530-long-story-short-eine-kunstgeschichte-aus-der-samm@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270102T143000Z
+DTSTART:20270102T143000Z
+DTEND:20270102T153000Z
+SUMMARY:Long Story Short. Eine Kunstgeschichte aus der Sammlung Brandhors
+ t von den 1960er-Jahren bis zur Gegenwart
+LOCATION:Museum Brandhorst\, Theresienstraße 35A\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-01-02&event=1107
+URL:https://www.pinakothek.de/de/programm?date=2027-01-02&event=1107
+END:VEVENT
+END:VCALENDAR

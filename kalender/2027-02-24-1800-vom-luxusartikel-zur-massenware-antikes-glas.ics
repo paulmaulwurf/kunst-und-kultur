@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-24-1800-vom-luxusartikel-zur-massenware-antikes-glas@kunst-un
+ d-kultur-muenchen
+DTSTAMP:20270224T170000Z
+DTSTART:20270224T170000Z
+DTEND:20270224T180000Z
+SUMMARY:Vom Luxusartikel zur Massenware. Antikes Glas
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Florian Knauß\nNur Museumseintritt\nhttps://www.antike-a
+ m-koenigsplatz.mwn.de/event/vom-luxusartikel-zur-massenware-antikes-glas
+ /
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/vom-luxusartikel-zur-
+ massenware-antikes-glas/
+END:VEVENT
+END:VCALENDAR

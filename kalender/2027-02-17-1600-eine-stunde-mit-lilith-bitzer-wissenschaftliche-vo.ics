@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-17-1600-eine-stunde-mit-lilith-bitzer-wissenschaftliche-vo@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270217T150000Z
+DTSTART:20270217T150000Z
+DTEND:20270217T160000Z
+SUMMARY:Eine Stunde mit ... Lilith Bitzer\, wissenschaftliche Volontärin
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-02-17&event=1563
+URL:https://www.pinakothek.de/de/programm?date=2027-02-17&event=1563
+END:VEVENT
+END:VCALENDAR

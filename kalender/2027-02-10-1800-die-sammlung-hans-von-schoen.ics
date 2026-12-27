@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-10-1800-die-sammlung-hans-von-schoen@kunst-und-kultur-muenche
+ n
+DTSTAMP:20270210T170000Z
+DTSTART:20270210T170000Z
+DTEND:20270210T180000Z
+SUMMARY:Die Sammlung Hans von Schoen
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Jörg Gebauer\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/die-sammlung-hans-von-schoen/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/die-sammlung-hans-von
+ -schoen/
+END:VEVENT
+END:VCALENDAR

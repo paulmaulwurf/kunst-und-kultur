@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-23-1900-von-pinsel-bis-hacke-was-passiert-eigentlich-auf-e@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270323T180000Z
+DTSTART:20270323T180000Z
+DTEND:20270323T190000Z
+SUMMARY:Von Pinsel bis Hacke – Was passiert eigentlich auf einer Ausgra
+ bung?
+LOCATION:Abgussmuseum\, Katharina-von-Bora-Straße 10\, 80333 München
+DESCRIPTION:Mit Raoul Kager\, Franziska Schmitt und Johanna Weiden\nEintr
+ itt frei\nEnde nicht angegeben\nhttps://www.abgussmuseum.de/de/veranstal
+ tungen#:~:text=Von%20Pinsel%20bis%20Hacke
+URL:https://www.abgussmuseum.de/de/veranstaltungen#:~:text=Von%20Pinsel%2
+ 0bis%20Hacke
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-1400-ikonen-der-ostkirche@kunst-und-kultur-muenchen
+DTSTAMP:20270124T130000Z
+DTSTART:20270124T130000Z
+DTEND:20270124T140000Z
+SUMMARY:Ikonen der Ostkirche
+LOCATION:Schloss Schleißheim\, Altes Schloss Schleißheim\, 85764 Obersc
+ hleißheim
+DESCRIPTION:Mit Dr. Inge Kreuz\nNur Museumseintritt\nhttps://www.bayerisc
+ hes-nationalmuseum.de/veranstaltungen/ikonen-der-ostkirche
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/ikonen-der-
+ ostkirche
+END:VEVENT
+END:VCALENDAR

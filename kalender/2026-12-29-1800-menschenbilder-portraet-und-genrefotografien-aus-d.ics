@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29-1800-menschenbilder-portraet-und-genrefotografien-aus-d@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20261229T170000Z
+DTSTART:20261229T170000Z
+DTEND:20261229T180000Z
+SUMMARY:Menschenbilder. Porträt- und Genrefotografien aus der Sammlung D
+ ietmar Siegert
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2026-12-29&event=1572
+URL:https://www.pinakothek.de/de/programm?date=2026-12-29&event=1572
+END:VEVENT
+END:VCALENDAR

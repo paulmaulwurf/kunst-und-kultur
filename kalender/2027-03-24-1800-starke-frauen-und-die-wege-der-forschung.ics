@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-24-1800-starke-frauen-und-die-wege-der-forschung@kunst-und-ku
+ ltur-muenchen
+DTSTAMP:20270324T170000Z
+DTSTART:20270324T170000Z
+DTEND:20270324T180000Z
+SUMMARY:Starke Frauen und die Wege der Forschung
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Martin Schulz\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/starke-frauen-und-die-wege-der-forschung/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/starke-frauen-und-die
+ -wege-der-forschung/
+END:VEVENT
+END:VCALENDAR

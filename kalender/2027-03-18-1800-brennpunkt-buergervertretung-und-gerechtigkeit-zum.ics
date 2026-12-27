@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-18-1800-brennpunkt-buergervertretung-und-gerechtigkeit-zum@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270318T170000Z
+DTSTART:20270318T170000Z
+DTEND:20270318T180000Z
+SUMMARY:Brennpunkt: Bürgervertretung und Gerechtigkeit: Zum Tag der Demo
+ kratiegeschichte 2027
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Katharina Hantschmann\nNur Museumseintritt\nhttps://w
+ ww.bayerisches-nationalmuseum.de/veranstaltungen/burgervertretung-und-ge
+ rechtigkeit
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/burgervertr
+ etung-und-gerechtigkeit
+END:VEVENT
+END:VCALENDAR

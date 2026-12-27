@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-12-1400-30-minuten-ein-werk-max-liebermann-1847-1935-selbs@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270212T130000Z
+DTSTART:20270212T130000Z
+DTEND:20270212T133000Z
+SUMMARY:30 Minuten - ein Werk: Max Liebermann (1847-1935): Selbstbildnis 
+ im Malkittel\, um 1922
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-02-12&event=956
+URL:https://www.pinakothek.de/de/programm?date=2027-02-12&event=956
+END:VEVENT
+END:VCALENDAR

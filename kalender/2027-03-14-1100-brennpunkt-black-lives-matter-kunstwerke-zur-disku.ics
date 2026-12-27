@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-1100-brennpunkt-black-lives-matter-kunstwerke-zur-disku@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270314T100000Z
+DTSTART:20270314T100000Z
+DTEND:20270314T110000Z
+SUMMARY:Brennpunkt: Black Lives Matter: Kunstwerke zur Diskussion
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Raphael Beuing\nNur Museumseintritt\nhttps://www.baye
+ risches-nationalmuseum.de/veranstaltungen/black-lives-matter
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/black-lives
+ -matter
+END:VEVENT
+END:VCALENDAR

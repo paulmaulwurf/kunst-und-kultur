@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-27-1100-in-between-schoene-krippen-zwischen-den-jahren@kunst-
+ und-kultur-muenchen
+DTSTAMP:20261227T100000Z
+DTSTART:20261227T100000Z
+DTEND:20261227T110000Z
+SUMMARY:In-between: Schöne Krippen zwischen den Jahren
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Thomas Schindler\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/in-between
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/in-between
+END:VEVENT
+END:VCALENDAR

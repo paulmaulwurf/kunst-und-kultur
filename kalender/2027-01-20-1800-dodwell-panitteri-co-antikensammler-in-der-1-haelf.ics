@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-1800-dodwell-panitteri-co-antikensammler-in-der-1-haelf@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270120T170000Z
+DTSTART:20270120T170000Z
+DTEND:20270120T180000Z
+SUMMARY:Dodwell\, Panitteri & Co. – Antikensammler in der 1. Hälfte de
+ s 19. Jhs.
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Jörg Gebauer\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/dodwell-panitteri-co-antikensammler-in-der-1-
+ haelfte-des-19-jhs/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/dodwell-panitteri-co-
+ antikensammler-in-der-1-haelfte-des-19-jhs/
+END:VEVENT
+END:VCALENDAR

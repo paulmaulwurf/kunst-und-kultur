@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-1800-dionysos-und-sein-gefolge@kunst-und-kultur-muenchen
+DTSTAMP:20270225T170000Z
+DTSTART:20270225T170000Z
+DTEND:20270225T180000Z
+SUMMARY:Dionysos und sein Gefolge
+LOCATION:Glyptothek\, Königsplatz 3\, 80333 München
+DESCRIPTION:Mit Markus Löx\nNur Museumseintritt\nhttps://www.antike-am-k
+ oenigsplatz.mwn.de/event/dionysos-und-sein-gefolge-2/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/dionysos-und-sein-gef
+ olge-2/
+END:VEVENT
+END:VCALENDAR

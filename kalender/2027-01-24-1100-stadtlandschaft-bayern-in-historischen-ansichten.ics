@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-1100-stadtlandschaft-bayern-in-historischen-ansichten@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270124T100000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T110000Z
+SUMMARY:StadtLandschaft: Bayern in historischen Ansichten
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Sybe Wartena\nNur Museumseintritt\nhttps://www.bayeri
+ sches-nationalmuseum.de/veranstaltungen/stadtlandschaft-4
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/stadtlandsc
+ haft-4
+END:VEVENT
+END:VCALENDAR

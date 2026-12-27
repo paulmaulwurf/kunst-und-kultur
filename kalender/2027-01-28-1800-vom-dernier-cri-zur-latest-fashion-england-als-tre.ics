@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-28-1800-vom-dernier-cri-zur-latest-fashion-england-als-tre@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270128T170000Z
+DTSTART:20270128T170000Z
+DTEND:20270128T180000Z
+SUMMARY:Vom Dernier Cri zur Latest Fashion: England als Trendsetter im 18
+ . Jahrhundert
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Johannes Pietsch\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/vom-dernier-cri
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/vom-dernier
+ -cri
+END:VEVENT
+END:VCALENDAR

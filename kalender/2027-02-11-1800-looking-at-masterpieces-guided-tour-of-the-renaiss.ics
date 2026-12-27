@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-11-1800-looking-at-masterpieces-guided-tour-of-the-renaiss@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270211T170000Z
+DTSTART:20270211T170000Z
+DTEND:20270211T180000Z
+SUMMARY:Looking at Masterpieces: Guided Tour of the Renaissance and Baroq
+ ue Collections in English
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Jens Ludwig Burk\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/looking-at-masterpieces
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/looking-at-
+ masterpieces
+END:VEVENT
+END:VCALENDAR

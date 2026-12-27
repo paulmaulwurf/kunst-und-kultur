@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-04-1800-der-gymnasiarch-von-apollonia@kunst-und-kultur-muench
+ en
+DTSTAMP:20270304T170000Z
+DTSTART:20270304T170000Z
+DTEND:20270304T180000Z
+SUMMARY:Der Gymnasiarch von Apollonia
+LOCATION:Glyptothek\, Königsplatz 3\, 80333 München
+DESCRIPTION:Mit Oliver Hülden\nNur Museumseintritt\nhttps://www.antike-a
+ m-koenigsplatz.mwn.de/event/der-gymnasiarch-von-apollonia/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/der-gymnasiarch-von-a
+ pollonia/
+END:VEVENT
+END:VCALENDAR

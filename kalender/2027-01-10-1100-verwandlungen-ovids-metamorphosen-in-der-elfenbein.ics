@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-1100-verwandlungen-ovids-metamorphosen-in-der-elfenbein@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270110T100000Z
+DTSTART:20270110T100000Z
+DTEND:20270110T110000Z
+SUMMARY:Verwandlungen: Ovids Metamorphosen in der Elfenbeinkunst des Baro
+ ck
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Jens Ludwig Burk\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/verwandlungen
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/verwandlung
+ en
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-1900-meninx-die-antike-purpurmetropole@kunst-und-kultur-mu
+ enchen
+DTSTAMP:20270216T180000Z
+DTSTART:20270216T180000Z
+DTEND:20270216T190000Z
+SUMMARY:Meninx – Die antike Purpurmetropole
+LOCATION:Abgussmuseum\, Katharina-von-Bora-Straße 10\, 80333 München
+DESCRIPTION:Kuratorenführung\nEintritt frei\nEnde nicht angegeben\nDie K
+ uratoren zeigen\, was die Münchner Grabungen in der antiken Purpurstadt
+  von 2015 bis 2026 ergeben haben.\nhttps://www.abgussmuseum.de/de/verans
+ taltungen#:~:text=Meninx
+URL:https://www.abgussmuseum.de/de/veranstaltungen#:~:text=Meninx
+END:VEVENT
+END:VCALENDAR

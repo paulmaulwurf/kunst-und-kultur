@@ -1,0 +1,6 @@
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/kalender/
+.DS_Store

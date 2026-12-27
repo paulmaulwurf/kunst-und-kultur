@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-24-1830-after-work-liaisons-30-minuten-ein-werk-antoine-wa@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270224T173000Z
+DTSTART:20270224T173000Z
+DTEND:20270224T180000Z
+SUMMARY:After Work Liaisons: 30 Minuten\, ein Werk – Antoine Watteau\, 
+ Gesellschaft im Freien\, 1718/21
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Angelika Burger\nNur Museumseintritt\nhttps://www.pinakot
+ hek.de/de/programm?date=2027-02-24&event=1551
+URL:https://www.pinakothek.de/de/programm?date=2027-02-24&event=1551
+END:VEVENT
+END:VCALENDAR

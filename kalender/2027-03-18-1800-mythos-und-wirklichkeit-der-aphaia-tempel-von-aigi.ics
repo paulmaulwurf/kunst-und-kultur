@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-18-1800-mythos-und-wirklichkeit-der-aphaia-tempel-von-aigi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270318T170000Z
+DTSTART:20270318T170000Z
+DTEND:20270318T180000Z
+SUMMARY:Mythos und Wirklichkeit - Der Aphaia-Tempel von Aigina
+LOCATION:Glyptothek\, Königsplatz 3\, 80333 München
+DESCRIPTION:Mit Martin Schulz\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/mythos-und-wirklichkeit-der-aphaia-tempel-von
+ -aigina/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/mythos-und-wirklichke
+ it-der-aphaia-tempel-von-aigina/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-1800-exekias@kunst-und-kultur-muenchen
+DTSTAMP:20270127T170000Z
+DTSTART:20270127T170000Z
+DTEND:20270127T180000Z
+SUMMARY:Exekias
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Christian Gliwitzky\nNur Museumseintritt\nVizedirektor Ch
+ ristian Gliwitzky über den Maler der berühmten Dionysos-Schale\, die i
+ n diesem Haus steht.\nhttps://www.antike-am-koenigsplatz.mwn.de/event/ex
+ ekias-2/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/exekias-2/
+END:VEVENT
+END:VCALENDAR

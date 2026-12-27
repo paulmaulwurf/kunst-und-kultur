@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-1830-in-my-head-exzentrische-figurationen-bei-jana-eule@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270218T173000Z
+DTSTART:20270218T173000Z
+DTEND:20270218T183000Z
+SUMMARY:In My Head. Exzentrische Figurationen bei Jana Euler & Kara Walke
+ r
+LOCATION:Museum Brandhorst\, Theresienstraße 35A\, 80333 München
+DESCRIPTION:Mit Kristina Schmidt\nNur Museumseintritt\nhttps://www.pinako
+ thek.de/de/programm?date=2027-02-18&event=1506
+URL:https://www.pinakothek.de/de/programm?date=2027-02-18&event=1506
+END:VEVENT
+END:VCALENDAR

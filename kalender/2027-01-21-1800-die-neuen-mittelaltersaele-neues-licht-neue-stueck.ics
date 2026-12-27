@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1800-die-neuen-mittelaltersaele-neues-licht-neue-stueck@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270121T170000Z
+DTSTART:20270121T170000Z
+DTEND:20270121T180000Z
+SUMMARY:Die neuen Mittelaltersäle: Neues Licht\, neue Stücke\, neue Ein
+ sichten
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Matthias Weniger\nNur Museumseintritt\nMatthias Wenig
+ er leitet die ältere Skulptur und Malerei. Vieles in den neu gestaltete
+ n Sälen war seit Jahrzehnten nicht zu sehen.\nhttps://www.bayerisches-n
+ ationalmuseum.de/veranstaltungen/die-neuen-mittelalters%C3%A4le
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/die-neuen-m
+ ittelalters%C3%A4le
+END:VEVENT
+END:VCALENDAR

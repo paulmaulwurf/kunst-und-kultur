@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1830-long-story-short-arte-povera-und-minimalismus-die@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270121T173000Z
+DTSTART:20270121T173000Z
+DTEND:20270121T183000Z
+SUMMARY:Long Story Short. Arte Povera und Minimalismus. Die 1960er und -7
+ 0er Jahre
+LOCATION:Museum Brandhorst\, Theresienstraße 35A\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-01-21&event=1109
+URL:https://www.pinakothek.de/de/programm?date=2027-01-21&event=1109
+END:VEVENT
+END:VCALENDAR

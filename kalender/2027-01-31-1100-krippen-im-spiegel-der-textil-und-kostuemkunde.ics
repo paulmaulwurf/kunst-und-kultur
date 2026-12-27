@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-1100-krippen-im-spiegel-der-textil-und-kostuemkunde@kunst-
+ und-kultur-muenchen
+DTSTAMP:20270131T100000Z
+DTSTART:20270131T100000Z
+DTEND:20270131T110000Z
+SUMMARY:Krippen im Spiegel der Textil-und Kostümkunde
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Andrea Mayerhofer-Llanes\nNur Museumseintritt\nhttps:
+ //www.bayerisches-nationalmuseum.de/veranstaltungen/krippen-im-spiegel-d
+ er-textil-und-kostumkunde
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/krippen-im-
+ spiegel-der-textil-und-kostumkunde
+END:VEVENT
+END:VCALENDAR

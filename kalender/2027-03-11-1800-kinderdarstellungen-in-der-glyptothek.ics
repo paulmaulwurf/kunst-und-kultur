@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-11-1800-kinderdarstellungen-in-der-glyptothek@kunst-und-kultu
+ r-muenchen
+DTSTAMP:20270311T170000Z
+DTSTART:20270311T170000Z
+DTEND:20270311T180000Z
+SUMMARY:Kinderdarstellungen in der Glyptothek
+LOCATION:Glyptothek\, Königsplatz 3\, 80333 München
+DESCRIPTION:Mit Jörg Gebauer\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/kinderdarstellungen-in-der-glyptothek-2/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/kinderdarstellungen-i
+ n-der-glyptothek-2/
+END:VEVENT
+END:VCALENDAR

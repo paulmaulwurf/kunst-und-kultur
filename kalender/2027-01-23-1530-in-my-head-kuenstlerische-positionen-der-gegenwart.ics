@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-1530-in-my-head-kuenstlerische-positionen-der-gegenwart@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270123T143000Z
+DTSTART:20270123T143000Z
+DTEND:20270123T153000Z
+SUMMARY:In My Head. Künstlerische Positionen der Gegenwart
+LOCATION:Museum Brandhorst\, Theresienstraße 35A\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-01-23&event=1512
+URL:https://www.pinakothek.de/de/programm?date=2027-01-23&event=1512
+END:VEVENT
+END:VCALENDAR

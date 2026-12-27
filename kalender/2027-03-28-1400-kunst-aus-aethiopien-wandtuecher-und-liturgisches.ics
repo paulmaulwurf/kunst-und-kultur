@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-28-1400-kunst-aus-aethiopien-wandtuecher-und-liturgisches@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270328T120000Z
+DTSTART:20270328T120000Z
+DTEND:20270328T130000Z
+SUMMARY:Kunst aus Äthiopien: Wandtücher und liturgisches Gerät
+LOCATION:Schloss Schleißheim\, Altes Schloss Schleißheim\, 85764 Obersc
+ hleißheim
+DESCRIPTION:Mit Dr. Inge Kreuz\nNur Museumseintritt\nhttps://www.bayerisc
+ hes-nationalmuseum.de/veranstaltungen/kunst-aus-%C3%A4thiopien
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/kunst-aus-%
+ C3%A4thiopien
+END:VEVENT
+END:VCALENDAR

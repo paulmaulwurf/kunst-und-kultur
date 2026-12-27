@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-18-1800-buchvorstellung-fritz-koenig-ganz-nah@kunst-und-kultu
+ r-muenchen
+DTSTAMP:20270118T170000Z
+DTSTART:20270118T170000Z
+DTEND:20270118T183000Z
+SUMMARY:Buchvorstellung: Fritz Koenig. Ganz nah
+LOCATION:Lenbachhaus\, Luisenstraße 33\, 80333 München
+DESCRIPTION:Eintritt frei\nhttps://www.lenbachhaus.de/besuchen/kalender/t
+ ermin/fritz-koenig-ganz-nah-19211
+URL:https://www.lenbachhaus.de/besuchen/kalender/termin/fritz-koenig-ganz
+ -nah-19211
+END:VEVENT
+END:VCALENDAR

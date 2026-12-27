@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-1500-can-you-imagine-die-sammlungspraesentation-der-sam@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270213T140000Z
+DTSTART:20270213T140000Z
+DTEND:20270213T150000Z
+SUMMARY:Can You Imagine?: Die Sammlungspräsentation der Sammlung Moderne
+  Kunst
+LOCATION:Pinakothek der Moderne\, Barer Straße 40\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-02-13&event=935
+URL:https://www.pinakothek.de/de/programm?date=2027-02-13&event=935
+END:VEVENT
+END:VCALENDAR

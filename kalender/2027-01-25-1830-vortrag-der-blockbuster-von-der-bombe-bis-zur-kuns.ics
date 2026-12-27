@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-25-1830-vortrag-der-blockbuster-von-der-bombe-bis-zur-kuns@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270125T173000Z
+DTSTART:20270125T173000Z
+DTEND:20270125T190000Z
+SUMMARY:Vortrag: Der Blockbuster. Von der Bombe bis zur Kunstausstellung
+LOCATION:Lenbachhaus\, Luisenstraße 33\, 80333 München
+DESCRIPTION:Mit Matthias Mühling\nEintritt frei\nhttps://www.lenbachhaus
+ .de/besuchen/kalender/termin/der-blockbuster-19240
+URL:https://www.lenbachhaus.de/besuchen/kalender/termin/der-blockbuster-1
+ 9240
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-03-1800-graf-adolf-von-schack-als-sammler-konkurrent-zu-lu@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270303T170000Z
+DTSTART:20270303T170000Z
+DTEND:20270303T180000Z
+SUMMARY:Graf Adolf von Schack als Sammler–Konkurrent zu Ludwig I.
+LOCATION:Sammlung Schack\, Prinzregentenstraße 9\, 80538 München
+DESCRIPTION:Mit Dr. Ulrike Kvech-Hoppe\nNur Museumseintritt\nhttps://www.
+ pinakothek.de/de/programm?date=2027-03-03&event=1616
+URL:https://www.pinakothek.de/de/programm?date=2027-03-03&event=1616
+END:VEVENT
+END:VCALENDAR

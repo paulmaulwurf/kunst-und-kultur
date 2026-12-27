@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-1900-ausgrabungen-in-3d-zum-neuen-modell-des-forums-von@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270119T180000Z
+DTSTART:20270119T180000Z
+DTEND:20270119T190000Z
+SUMMARY:Ausgrabungen in 3D – Zum neuen Modell des Forums von Meninx
+LOCATION:Abgussmuseum\, Katharina-von-Bora-Straße 10\, 80333 München
+DESCRIPTION:Mit Moritz Baiter und Sebastian Kranz\nEintritt frei\nEnde ni
+ cht angegeben\nhttps://www.abgussmuseum.de/de/veranstaltungen#:~:text=Au
+ sgrabungen%20in%203D
+URL:https://www.abgussmuseum.de/de/veranstaltungen#:~:text=Ausgrabungen%2
+ 0in%203D
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-23-1815-vortrag-aegyptologie-an-der-ludwig-maximilians-uni@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270323T171500Z
+DTSTART:20270323T171500Z
+DTEND:20270323T181500Z
+SUMMARY:Vortrag: Ägyptologie an der Ludwig-Maximilians-Universität Mün
+ chen
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:Mit Prof. Dr. Martina Ullmann\n4 €\nEnde nicht angegeben\nh
+ ttps://smaek.de/veranstaltungen/aegyptologie-an-der-ludwig-maximilians-u
+ niversitaet-muenchen/
+URL:https://smaek.de/veranstaltungen/aegyptologie-an-der-ludwig-maximilia
+ ns-universitaet-muenchen/
+END:VEVENT
+END:VCALENDAR

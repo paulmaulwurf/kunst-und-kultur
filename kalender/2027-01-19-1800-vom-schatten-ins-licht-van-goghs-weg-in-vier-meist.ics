@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-1800-vom-schatten-ins-licht-van-goghs-weg-in-vier-meist@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270119T170000Z
+DTSTART:20270119T170000Z
+DTEND:20270119T180000Z
+SUMMARY:Vom Schatten ins Licht – Van Goghs Weg in vier Meisterwerken
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Gordon Prager\nNur Museumseintritt\nhttps://www.pinakothe
+ k.de/de/programm?date=2027-01-19&event=1599
+URL:https://www.pinakothek.de/de/programm?date=2027-01-19&event=1599
+END:VEVENT
+END:VCALENDAR

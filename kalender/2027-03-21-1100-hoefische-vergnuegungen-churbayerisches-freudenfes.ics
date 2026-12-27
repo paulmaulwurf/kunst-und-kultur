@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-21-1100-hoefische-vergnuegungen-churbayerisches-freudenfes@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270321T100000Z
+DTSTART:20270321T100000Z
+DTEND:20270321T110000Z
+SUMMARY:Höfische Vergnügungen: Churbayerisches Freudenfest zur Geburt v
+ on Max III. Joseph
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Sigrid Epp\nNur Museumseintritt\nhttps://www.bayerisc
+ hes-nationalmuseum.de/veranstaltungen/h%C3%B6fische-vergn%C3%BCgungen
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/h%C3%B6fisc
+ he-vergn%C3%BCgungen
+END:VEVENT
+END:VCALENDAR

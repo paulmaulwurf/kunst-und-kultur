@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-04-1800-extra-offenes-haus-mit-musik-freier-eintritt-keine@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270304T170000Z
+DTSTART:20270304T170000Z
+DTEND:20270304T210000Z
+SUMMARY:extra+: offenes Haus mit Musik\, freier Eintritt (keine Führung)
+LOCATION:Lenbachhaus\, Luisenstraße 33\, 80333 München
+DESCRIPTION:Eintritt frei\nhttps://www.lenbachhaus.de/besuchen/kalender/t
+ ermin/extra-feat-radio-80000-19245
+URL:https://www.lenbachhaus.de/besuchen/kalender/termin/extra-feat-radio-
+ 80000-19245
+END:VEVENT
+END:VCALENDAR

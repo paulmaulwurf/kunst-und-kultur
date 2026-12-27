@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-18-1800-die-sogenannten-marius-und-sulla@kunst-und-kultur-mue
+ nchen
+DTSTAMP:20270218T170000Z
+DTSTART:20270218T170000Z
+DTEND:20270218T180000Z
+SUMMARY:Die sogenannten Marius und Sulla
+LOCATION:Glyptothek\, Königsplatz 3\, 80333 München
+DESCRIPTION:Mit Dennis Joch\nNur Museumseintritt\nhttps://www.antike-am-k
+ oenigsplatz.mwn.de/event/die-sogenannten-marius-und-sulla/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/die-sogenannten-mariu
+ s-und-sulla/
+END:VEVENT
+END:VCALENDAR

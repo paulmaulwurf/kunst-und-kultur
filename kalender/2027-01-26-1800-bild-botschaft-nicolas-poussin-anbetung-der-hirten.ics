@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-26-1800-bild-botschaft-nicolas-poussin-anbetung-der-hirten@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270126T170000Z
+DTSTART:20270126T170000Z
+DTEND:20270126T190000Z
+SUMMARY:Bild & Botschaft: Nicolas Poussin Anbetung der Hirten (um 1650-16
+ 57)
+LOCATION:Hörsaal C 123\, Universitätsgebäude Theresienstraße 41 (gege
+ nüber der Pinakothek der Moderne)
+DESCRIPTION:Mit Dr. Elisabeth Hipp und Prof. Dr. Christine Jacobi\nTreffp
+ unkt: Hörsaal C 123\, Universitätsgebäude Theresienstraße 41 (gegen
+ über der Pinakothek der Moderne)\nNur Museumseintritt\nEine Stunde übe
+ r ein einziges Bild\, danach Gespräch vor dem Original. Elisabeth Hipp 
+ leitet die französische Malerei und hat ein Buch über Poussin geschrie
+ ben.\nhttps://www.pinakothek.de/de/programm?date=2027-01-26&event=1238
+URL:https://www.pinakothek.de/de/programm?date=2027-01-26&event=1238
+END:VEVENT
+END:VCALENDAR

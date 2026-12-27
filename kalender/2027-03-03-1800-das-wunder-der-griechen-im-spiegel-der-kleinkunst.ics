@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-03-1800-das-wunder-der-griechen-im-spiegel-der-kleinkunst@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270303T170000Z
+DTSTART:20270303T170000Z
+DTEND:20270303T180000Z
+SUMMARY:Das Wunder der Griechen im Spiegel der Kleinkunst
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Martin Schulz\nNur Museumseintritt\nhttps://www.antike-am
+ -koenigsplatz.mwn.de/event/das-wunder-der-griechen-im-spiegel-der-kleink
+ unst/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/das-wunder-der-griech
+ en-im-spiegel-der-kleinkunst/
+END:VEVENT
+END:VCALENDAR

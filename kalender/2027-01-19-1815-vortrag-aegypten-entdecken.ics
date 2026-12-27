@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-1815-vortrag-aegypten-entdecken@kunst-und-kultur-muenchen
+DTSTAMP:20270119T171500Z
+DTSTART:20270119T171500Z
+DTEND:20270119T181500Z
+SUMMARY:Vortrag: Ägypten entdecken
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:4 €\nEnde nicht angegeben\nhttps://smaek.de/veranstaltungen
+ /aegypten-entdecken/
+URL:https://smaek.de/veranstaltungen/aegypten-entdecken/
+END:VEVENT
+END:VCALENDAR

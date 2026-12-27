@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-03-1330-30-minuten-ein-werk-das-schlaraffenland-von-pieter@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270103T123000Z
+DTSTART:20270103T123000Z
+DTEND:20270103T130000Z
+SUMMARY:30 Minuten: Ein Werk: „Das Schlaraffenland“ von Pieter Bruege
+ l d. Ä.
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Angelika Burger\nNur Museumseintritt\nhttps://www.pinako
+ thek.de/de/programm?date=2027-01-03&event=1064
+URL:https://www.pinakothek.de/de/programm?date=2027-01-03&event=1064
+END:VEVENT
+END:VCALENDAR

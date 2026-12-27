@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11-1600-im-kippen-staedtischer-kulturbetrieb-nach-1930@kunst-
+ und-kultur-muenchen
+DTSTAMP:20270111T150000Z
+DTSTART:20270111T150000Z
+DTEND:20270111T200000Z
+SUMMARY:Im Kippen: Städtischer Kulturbetrieb nach 1930
+LOCATION:Lenbachhaus\, Luisenstraße 33\, 80333 München
+DESCRIPTION:Fachtagung\, mit Anmeldung\nEintritt frei\nhttps://www.lenbac
+ hhaus.de/besuchen/kalender/termin/im-kippen-staedtischer-kulturbetrieb-n
+ ach-1930-19206
+URL:https://www.lenbachhaus.de/besuchen/kalender/termin/im-kippen-staedti
+ scher-kulturbetrieb-nach-1930-19206
+END:VEVENT
+END:VCALENDAR

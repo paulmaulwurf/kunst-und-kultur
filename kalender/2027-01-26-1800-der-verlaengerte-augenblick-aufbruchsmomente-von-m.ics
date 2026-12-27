@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-26-1800-der-verlaengerte-augenblick-aufbruchsmomente-von-m@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270126T170000Z
+DTSTART:20270126T170000Z
+DTEND:20270126T180000Z
+SUMMARY:Der verlängerte Augenblick - Aufbruchsmomente von Menzel und Lei
+ bl bis Manet und Hodler
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Dr. Veronika Schroeder\nNur Museumseintritt\nhttps://www.
+ pinakothek.de/de/programm?date=2027-01-26&event=1606
+URL:https://www.pinakothek.de/de/programm?date=2027-01-26&event=1606
+END:VEVENT
+END:VCALENDAR

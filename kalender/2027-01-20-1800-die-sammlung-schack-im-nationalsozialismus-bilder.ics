@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-1800-die-sammlung-schack-im-nationalsozialismus-bilder@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270120T170000Z
+DTSTART:20270120T170000Z
+DTEND:20270120T180000Z
+SUMMARY:Die Sammlung Schack im Nationalsozialismus. Bilder\, Mythen\, Fak
+ ten
+LOCATION:Sammlung Schack\, Prinzregentenstraße 9\, 80538 München
+DESCRIPTION:Mit Jochen Meister\nNur Museumseintritt\nhttps://www.pinakoth
+ ek.de/de/programm?date=2027-01-20&event=909
+URL:https://www.pinakothek.de/de/programm?date=2027-01-20&event=909
+END:VEVENT
+END:VCALENDAR

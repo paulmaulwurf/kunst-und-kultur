@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-1600-tatort-kunstgeschichte@kunst-und-kultur-muenchen
+DTSTAMP:20270102T150000Z
+DTSTART:20270102T150000Z
+DTEND:20270102T160000Z
+SUMMARY:Tatort Kunstgeschichte
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Ulrike Kvech-Hoppe\nNur Museumseintritt\nhttps://www.pina
+ kothek.de/de/programm?date=2027-01-02&event=952
+URL:https://www.pinakothek.de/de/programm?date=2027-01-02&event=952
+END:VEVENT
+END:VCALENDAR

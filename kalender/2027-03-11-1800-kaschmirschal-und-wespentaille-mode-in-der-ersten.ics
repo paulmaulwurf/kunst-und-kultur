@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-11-1800-kaschmirschal-und-wespentaille-mode-in-der-ersten@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270311T170000Z
+DTSTART:20270311T170000Z
+DTEND:20270311T180000Z
+SUMMARY:Kaschmirschal und Wespentaille: Mode in der ersten Hälfte des 19
+ . Jahrhunderts
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Johannes Pietsch\nNur Museumseintritt\nJohannes Piets
+ ch betreut die Textilsammlung und hat historische Kleider rekonstruiert.
+ \nhttps://www.bayerisches-nationalmuseum.de/veranstaltungen/kaschmirscha
+ l-und-wespentaille
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/kaschmirsch
+ al-und-wespentaille
+END:VEVENT
+END:VCALENDAR

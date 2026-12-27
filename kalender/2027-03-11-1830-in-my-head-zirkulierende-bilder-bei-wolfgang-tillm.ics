@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-11-1830-in-my-head-zirkulierende-bilder-bei-wolfgang-tillm@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270311T173000Z
+DTSTART:20270311T173000Z
+DTEND:20270311T183000Z
+SUMMARY:In My Head. Zirkulierende Bilder bei Wolfgang Tillmans & Martine 
+ Syms
+LOCATION:Museum Brandhorst\, Theresienstraße 35A\, 80333 München
+DESCRIPTION:Mit Jochen Meister\nNur Museumseintritt\nhttps://www.pinakoth
+ ek.de/de/programm?date=2027-03-11&event=1510
+URL:https://www.pinakothek.de/de/programm?date=2027-03-11&event=1510
+END:VEVENT
+END:VCALENDAR

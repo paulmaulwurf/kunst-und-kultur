@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-17-1800-arnold-boecklin-natur-und-mythos@kunst-und-kultur-mue
+ nchen
+DTSTAMP:20270217T170000Z
+DTSTART:20270217T170000Z
+DTEND:20270217T180000Z
+SUMMARY:Arnold Böcklin. Natur und Mythos
+LOCATION:Sammlung Schack\, Prinzregentenstraße 9\, 80538 München
+DESCRIPTION:Mit Dr. Alina Langer\nNur Museumseintritt\nhttps://www.pinako
+ thek.de/de/programm?date=2027-02-17&event=1615
+URL:https://www.pinakothek.de/de/programm?date=2027-02-17&event=1615
+END:VEVENT
+END:VCALENDAR

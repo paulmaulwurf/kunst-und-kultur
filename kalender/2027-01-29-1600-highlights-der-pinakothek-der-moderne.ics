@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-1600-highlights-der-pinakothek-der-moderne@kunst-und-kultu
+ r-muenchen
+DTSTAMP:20270129T150000Z
+DTSTART:20270129T150000Z
+DTEND:20270129T160000Z
+SUMMARY:Highlights der Pinakothek der Moderne
+LOCATION:Pinakothek der Moderne\, Barer Straße 40\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-01-29&event=935
+URL:https://www.pinakothek.de/de/programm?date=2027-01-29&event=935
+END:VEVENT
+END:VCALENDAR

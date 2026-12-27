@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-1500-galerie-der-alten-pinakothek@kunst-und-kultur-muenche
+ n
+DTSTAMP:20270129T140000Z
+DTSTART:20270129T140000Z
+DTEND:20270129T150000Z
+SUMMARY:Galerie der Alten Pinakothek
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Sybille Thebe\nNur Museumseintritt\nhttps://www.pinakothe
+ k.de/de/programm?date=2027-01-29&event=952
+URL:https://www.pinakothek.de/de/programm?date=2027-01-29&event=952
+END:VEVENT
+END:VCALENDAR

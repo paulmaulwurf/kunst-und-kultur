@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-1400-30-minuten-ein-werk-hubert-robert-1733-1808-abbruc@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270129T130000Z
+DTSTART:20270129T130000Z
+DTEND:20270129T133000Z
+SUMMARY:30 Minuten - ein Werk: Hubert Robert (1733-1808): Abbruch der Hä
+ user auf dem Pont au Change in Paris\, um 1788
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Nur Museumseintritt\nhttps://www.pinakothek.de/de/programm?da
+ te=2027-01-29&event=956
+URL:https://www.pinakothek.de/de/programm?date=2027-01-29&event=956
+END:VEVENT
+END:VCALENDAR

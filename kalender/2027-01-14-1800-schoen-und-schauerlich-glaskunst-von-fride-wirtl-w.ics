@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1800-schoen-und-schauerlich-glaskunst-von-fride-wirtl-w@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270114T170000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T180000Z
+SUMMARY:Schön und schauerlich: Glaskunst von Fride Wirtl-Walser
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Thomas Schindler\nNur Museumseintritt\nhttps://www.ba
+ yerisches-nationalmuseum.de/veranstaltungen/liminal-spaces-3
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/liminal-spa
+ ces-3
+END:VEVENT
+END:VCALENDAR

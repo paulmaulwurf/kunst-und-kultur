@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-1800-dandys-und-denker-maennermode-im-19-jahrhundert@kunst
+ -und-kultur-muenchen
+DTSTAMP:20270202T170000Z
+DTSTART:20270202T170000Z
+DTEND:20270202T180000Z
+SUMMARY:Dandys und Denker – Männermode im 19. Jahrhundert
+LOCATION:Alte Pinakothek\, Barer Straße 27\, 80333 München
+DESCRIPTION:Mit Elias Neuhaus\nNur Museumseintritt\nhttps://www.pinakothe
+ k.de/de/programm?date=2027-02-02&event=1608
+URL:https://www.pinakothek.de/de/programm?date=2027-02-02&event=1608
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-17-1800-zum-hintergrund-canosa-armento-co@kunst-und-kultur-mu
+ enchen
+DTSTAMP:20270217T170000Z
+DTSTART:20270217T170000Z
+DTEND:20270217T180000Z
+SUMMARY:Zum Hintergrund: Canosa\, Armento & Co.
+LOCATION:Antikensammlungen\, Königsplatz 1\, 80333 München
+DESCRIPTION:Mit Oliver Hülden\nNur Museumseintritt\nhttps://www.antike-a
+ m-koenigsplatz.mwn.de/event/zum-hintergrund-canosa-armento-co/
+URL:https://www.antike-am-koenigsplatz.mwn.de/event/zum-hintergrund-canos
+ a-armento-co/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29-1815-vortrag-unter-den-strahlen-des-aton@kunst-und-kultur-
+ muenchen
+DTSTAMP:20261229T171500Z
+DTSTART:20261229T171500Z
+DTEND:20261229T181500Z
+SUMMARY:Vortrag: Unter den Strahlen des Aton
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:Mit Dr. Sylvia Schoske\n4 €\nEnde nicht angegeben\nSylvia S
+ choske leitete das Museum 32 Jahre lang. Sie erzählt\, welche Rolle ein
+ e altägyptische Statuette im Skandalfilm „Die Sünderin“ spielt.\nh
+ ttps://smaek.de/veranstaltungen/unter-den-strahlen-des-aton/
+URL:https://smaek.de/veranstaltungen/unter-den-strahlen-des-aton/
+END:VEVENT
+END:VCALENDAR

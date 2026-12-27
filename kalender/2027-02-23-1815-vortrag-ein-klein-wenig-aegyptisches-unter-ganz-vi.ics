@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-23-1815-vortrag-ein-klein-wenig-aegyptisches-unter-ganz-vi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270223T171500Z
+DTSTART:20270223T171500Z
+DTEND:20270223T181500Z
+SUMMARY:Vortrag: Ein klein wenig Ägyptisches unter ganz vielen Antiken
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:Mit Prof. Dr. Oliver Hülden\n4 €\nEnde nicht angegeben\nht
+ tps://smaek.de/veranstaltungen/ein-klein-wenig-aegyptisches-unter-ganz-v
+ ielen-antiken/
+URL:https://smaek.de/veranstaltungen/ein-klein-wenig-aegyptisches-unter-g
+ anz-vielen-antiken/
+END:VEVENT
+END:VCALENDAR

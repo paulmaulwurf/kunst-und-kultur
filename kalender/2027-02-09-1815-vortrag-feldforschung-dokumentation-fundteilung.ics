@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-09-1815-vortrag-feldforschung-dokumentation-fundteilung@kunst
+ -und-kultur-muenchen
+DTSTAMP:20270209T171500Z
+DTSTART:20270209T171500Z
+DTEND:20270209T181500Z
+SUMMARY:Vortrag: Feldforschung\, Dokumentation\, Fundteilung
+LOCATION:Ägyptisches Museum\, Gabelsbergerstraße 35\, 80333 München
+DESCRIPTION:Mit Dr. Jan Dahms\n4 €\nEnde nicht angegeben\nhttps://smaek
+ .de/veranstaltungen/feldforschung-dokumentation-fundteilung/
+URL:https://smaek.de/veranstaltungen/feldforschung-dokumentation-fundteil
+ ung/
+END:VEVENT
+END:VCALENDAR
