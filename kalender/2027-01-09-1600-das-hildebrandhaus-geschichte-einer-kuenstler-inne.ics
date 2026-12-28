@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-1600-das-hildebrandhaus-geschichte-einer-kuenstler-inne@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270109T150000Z
+DTSTART:20270109T150000Z
+DTEND:20270109T160000Z
+SUMMARY:Das Hildebrandhaus. Geschichte einer Künstler*innen-Villa: Ausst
+ ellungsführung
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.muenchner-stadtbibliothek.de/veran
+ staltungen/details/das-hildebrandhaus-geschichte-einer-kuenstlerinnen-vi
+ lla-47746
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/das-
+ hildebrandhaus-geschichte-einer-kuenstlerinnen-villa-47746
+END:VEVENT
+END:VCALENDAR

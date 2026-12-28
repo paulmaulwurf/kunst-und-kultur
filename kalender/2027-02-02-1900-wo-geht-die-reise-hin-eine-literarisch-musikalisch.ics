@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-1900-wo-geht-die-reise-hin-eine-literarisch-musikalisch@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270202T180000Z
+DTSTART:20270202T180000Z
+DTEND:20270202T190000Z
+SUMMARY:Wo geht die Reise hin?: Eine literarisch-musikalische Collage üb
+ er Aufbruch & Zukunft
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/wo-geht-die-reise-hin/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/wo-geht-die-reise
+ -hin/
+END:VEVENT
+END:VCALENDAR

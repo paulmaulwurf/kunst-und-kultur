@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-1900-gruen-ueber-alles-natur-und-stadt-konkurrenz-oder@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270127T180000Z
+DTSTART:20270127T180000Z
+DTEND:20270127T190000Z
+SUMMARY:Grün über alles? Natur und Stadt – Konkurrenz oder Symbiose? 
+ Eine kunsthistorische Perspektive
+LOCATION:Akademie der Schönen Künste\, Max-Joseph-Platz 3\, 80539 Münc
+ hen
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.badsk.de/ver
+ anstaltungen/2027/gr%C3%BCn-%C3%BCber-alles-natur-und-stadt-%E2%80%93-ko
+ nkurrenz-oder-symbiose-eine
+URL:https://www.badsk.de/veranstaltungen/2027/gr%C3%BCn-%C3%BCber-alles-n
+ atur-und-stadt-%E2%80%93-konkurrenz-oder-symbiose-eine
+END:VEVENT
+END:VCALENDAR

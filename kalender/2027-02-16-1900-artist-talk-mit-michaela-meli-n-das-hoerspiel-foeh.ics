@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-1900-artist-talk-mit-michaela-meli-n-das-hoerspiel-foeh@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270216T180000Z
+DTSTART:20270216T180000Z
+DTEND:20270216T190000Z
+SUMMARY:Artist Talk mit Michaela Melián: Das Hörspiel „Föhrenwald“
+  über das ehemalige DP-Lager in Wolfratshausen
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.muenchner-st
+ adtbibliothek.de/veranstaltungen/details/artist-talk-mit-michaela-melian
+ -47758
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/arti
+ st-talk-mit-michaela-melian-47758
+END:VEVENT
+END:VCALENDAR

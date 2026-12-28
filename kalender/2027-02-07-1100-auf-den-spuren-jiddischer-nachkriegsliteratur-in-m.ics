@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-1100-auf-den-spuren-jiddischer-nachkriegsliteratur-in-m@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270207T100000Z
+DTSTART:20270207T100000Z
+DTEND:20270207T113000Z
+SUMMARY:Auf den Spuren jiddischer Nachkriegsliteratur in München: Spazie
+ rgang mit Lilly Maier
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.muenchner-stadtbibliothek.de/veran
+ staltungen/details/auf-den-spuren-jiddischer-nachkriegsliteratur-in-muen
+ chen-47616
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/auf-
+ den-spuren-jiddischer-nachkriegsliteratur-in-muenchen-47616
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-1100-kuratorenfuehrung-durch-die-dauerausstellung-subsa@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270124T100000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T110000Z
+SUMMARY:Kuratorenführung durch die Dauerausstellung Subsahara-Afrika
+LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München
+DESCRIPTION:Mit Dr. Stefan Eisenhofer\n6 € plus Eintritt\nEnde nicht an
+ gegeben\nhttps://www.museum-fuenf-kontinente.de/programm/kalender/2027/j
+ anuar/kuratorenfuehrung-subsahara-afrika-januar-2027
+URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/
+ kuratorenfuehrung-subsahara-afrika-januar-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-1900-dinosaurierkind-lesung-gespraech-mit-maryam-aras-u@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270202T180000Z
+DTSTART:20270202T180000Z
+DTEND:20270202T200000Z
+SUMMARY:»Dinosaurierkind«: Lesung & Gespräch mit Maryam Aras und Maha 
+ El Hissy
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.muenchner-stadtbibliothek.de/veran
+ staltungen/details/dinosaurierkind-47615
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/dino
+ saurierkind-47615
+END:VEVENT
+END:VCALENDAR

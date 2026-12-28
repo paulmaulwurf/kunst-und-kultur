@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-15-1900-lady-first-christine-lagarde-im-gespraech@kunst-und-k
+ ultur-muenchen
+DTSTAMP:20270215T180000Z
+DTSTART:20270215T180000Z
+DTEND:20270215T190000Z
+SUMMARY:Lady First: Christine Lagarde im Gespräch
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:20 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/lady-first/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/lady-first/
+END:VEVENT
+END:VCALENDAR

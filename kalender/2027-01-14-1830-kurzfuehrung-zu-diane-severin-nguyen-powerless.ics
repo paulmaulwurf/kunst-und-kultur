@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1830-kurzfuehrung-zu-diane-severin-nguyen-powerless@kunst-
+ und-kultur-muenchen
+DTSTAMP:20270114T173000Z
+DTSTART:20270114T173000Z
+DTEND:20270114T183000Z
+SUMMARY:Kurzführung zu „Diane Severin Nguyen. Powerless“
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, 80538 München
+DESCRIPTION:5 € plus Eintritt\nEnde nicht angegeben\nhttps://www.hausde
+ rkunst.de/veranstaltungen/kurzfuehrung-diane-severin-nguyen-powerless-33
+ 2069
+URL:https://www.hausderkunst.de/veranstaltungen/kurzfuehrung-diane-severi
+ n-nguyen-powerless-332069
+END:VEVENT
+END:VCALENDAR

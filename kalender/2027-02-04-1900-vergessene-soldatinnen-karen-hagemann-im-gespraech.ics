@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-1900-vergessene-soldatinnen-karen-hagemann-im-gespraech@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270204T180000Z
+DTSTART:20270204T180000Z
+DTEND:20270204T190000Z
+SUMMARY:Vergessene Soldatinnen: Karen Hagemann im Gespräch mit Hedwig Ri
+ chter & Isabelle Deflers
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/vergessene-soldatinnen/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/vergessene-soldat
+ innen/
+END:VEVENT
+END:VCALENDAR

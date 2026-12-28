@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-1815-vortrag-der-transplantierte-torso-antikenrezeption@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270113T171500Z
+DTSTART:20270113T171500Z
+DTEND:20270113T183000Z
+SUMMARY:Vortrag: Der transplantierte Torso. Antikenrezeption in der US-am
+ erikanischen Skulptur des 19. Jahrhunderts
+LOCATION:Zentralinstitut für Kunstgeschichte\, Katharina-von-Bora-Straß
+ e 10\, 80333 München
+DESCRIPTION:Mit Anna Degler\nEintritt frei\nhttps://www.zikg.eu/aktuelles
+ /veranstaltungen/2027/vortrag-anna-degler-der-transplantierte-torso-anti
+ kenrezeption-in-der-us-amerikanischen-skulptur-des-19-jahrhunderts
+URL:https://www.zikg.eu/aktuelles/veranstaltungen/2027/vortrag-anna-degle
+ r-der-transplantierte-torso-antikenrezeption-in-der-us-amerikanischen-sk
+ ulptur-des-19-jahrhunderts
+END:VEVENT
+END:VCALENDAR

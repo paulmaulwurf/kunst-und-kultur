@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-1900-lily-brett-lachen-gegen-das-grauen-dokumentarfilm@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270225T180000Z
+DTSTART:20270225T180000Z
+DTEND:20270225T190000Z
+SUMMARY:LILY BRETT – LACHEN GEGEN DAS GRAUEN: DOKUMENTARFILM VON IRENE 
+ HÖFER
+LOCATION:NS-Dokumentationszentrum München
+DESCRIPTION:Ort: NS-Dokumentationszentrum München\nEintritt frei\nEnde 
+ nicht angegeben\nhttps://www.literaturhaus-muenchen.de/veranstaltung/lil
+ y-brett-lachen-gegen-das-grauen/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/lily-brett-lachen
+ -gegen-das-grauen/
+END:VEVENT
+END:VCALENDAR

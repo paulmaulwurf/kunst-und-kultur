@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-25-1900-durch-diese-nacht-sehe-ich-keinen-einzigen-stern-e@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270125T180000Z
+DTSTART:20270125T180000Z
+DTEND:20270125T190000Z
+SUMMARY:Durch diese Nacht sehe ich keinen einzigen Stern: Ein Film von Da
+ gmar Knöpfel (2005)
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.literaturhau
+ s-muenchen.de/veranstaltung/durch-diese-nacht-sehe-ich-keinen-einzigen-s
+ tern/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/durch-diese-nacht
+ -sehe-ich-keinen-einzigen-stern/
+END:VEVENT
+END:VCALENDAR

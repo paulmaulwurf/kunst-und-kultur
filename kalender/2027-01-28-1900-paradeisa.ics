@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-28-1900-paradeisa@kunst-und-kultur-muenchen
+DTSTAMP:20270128T180000Z
+DTSTART:20270128T180000Z
+DTEND:20270128T190000Z
+SUMMARY:Paradeisa
+LOCATION:Akademie der Schönen Künste\, Max-Joseph-Platz 3\, 80539 Münc
+ hen
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.badsk.de/ver
+ anstaltungen/2027/paradeisa
+URL:https://www.badsk.de/veranstaltungen/2027/paradeisa
+END:VEVENT
+END:VCALENDAR

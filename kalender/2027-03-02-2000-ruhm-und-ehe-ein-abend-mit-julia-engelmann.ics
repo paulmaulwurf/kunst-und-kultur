@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-02-2000-ruhm-und-ehe-ein-abend-mit-julia-engelmann@kunst-und-
+ kultur-muenchen
+DTSTAMP:20270302T190000Z
+DTSTART:20270302T190000Z
+DTEND:20270302T200000Z
+SUMMARY:Ruhm und Ehe: Ein Abend mit Julia Engelmann
+LOCATION:Muffathalle
+DESCRIPTION:Ort: Muffathalle\n26 €\nEnde nicht angegeben\nhttps://www.l
+ iteraturhaus-muenchen.de/veranstaltung/ruhm-und-ehe/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/ruhm-und-ehe/
+END:VEVENT
+END:VCALENDAR

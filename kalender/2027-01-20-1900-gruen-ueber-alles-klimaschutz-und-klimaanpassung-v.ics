@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-1900-gruen-ueber-alles-klimaschutz-und-klimaanpassung-v@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270120T180000Z
+DTSTART:20270120T180000Z
+DTEND:20270120T190000Z
+SUMMARY:Grün über alles? Klimaschutz und Klimaanpassung versus Denkmals
+ chutz – Erste Antworten des Rechts
+LOCATION:Akademie der Schönen Künste\, Max-Joseph-Platz 3\, 80539 Münc
+ hen
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.badsk.de/ver
+ anstaltungen/2027/gr%C3%BCn-%C3%BCber-alles-klimaschutz-und-klimaanpassu
+ ng-versus-denkmalschutz-%E2%80%93-erste
+URL:https://www.badsk.de/veranstaltungen/2027/gr%C3%BCn-%C3%BCber-alles-k
+ limaschutz-und-klimaanpassung-versus-denkmalschutz-%E2%80%93-erste
+END:VEVENT
+END:VCALENDAR

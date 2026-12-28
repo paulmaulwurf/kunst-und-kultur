@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-08-1900-ein-paar-leuchtende-jahre-ein-abend-mit-joy-denala@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270308T180000Z
+DTSTART:20270308T180000Z
+DTEND:20270308T190000Z
+SUMMARY:Ein paar leuchtende Jahre: Ein Abend mit Joy Denalane
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:25 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/ein-paar-leuchtende-jahre/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/ein-paar-leuchten
+ de-jahre/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1900-die-kraft-der-sprache-8-abend@kunst-und-kultur-muench
+ en
+DTSTAMP:20270121T180000Z
+DTSTART:20270121T180000Z
+DTEND:20270121T190000Z
+SUMMARY:Die Kraft der Sprache – 8. Abend
+LOCATION:Akademie der Schönen Künste\, Max-Joseph-Platz 3\, 80539 Münc
+ hen
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.badsk.de/ver
+ anstaltungen/2027/die-kraft-der-sprache-%E2%80%93-8-abend
+URL:https://www.badsk.de/veranstaltungen/2027/die-kraft-der-sprache-%E2%8
+ 0%93-8-abend
+END:VEVENT
+END:VCALENDAR

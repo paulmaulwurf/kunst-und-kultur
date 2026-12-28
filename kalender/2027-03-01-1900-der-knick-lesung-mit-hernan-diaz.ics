@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-01-1900-der-knick-lesung-mit-hernan-diaz@kunst-und-kultur-mue
+ nchen
+DTSTAMP:20270301T180000Z
+DTSTART:20270301T180000Z
+DTEND:20270301T190000Z
+SUMMARY:Der Knick: Lesung mit HERNAN DIAZ
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:Preis auf der Terminseite\nEnde nicht angegeben\nhttps://www.
+ literaturhaus-muenchen.de/veranstaltung/der-knick/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/der-knick/
+END:VEVENT
+END:VCALENDAR

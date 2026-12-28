@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-04-1900-der-kampf-in-den-koepfen-wuetende-jungs-ein-abend@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270304T180000Z
+DTSTART:20270304T180000Z
+DTEND:20270304T190000Z
+SUMMARY:›DER KAMPF IN DEN KÖPFEN‹ & ›WÜTENDE JUNGS‹: Ein Abend 
+ mit Nina Kolleck
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:Preis auf der Terminseite\nEnde nicht angegeben\nhttps://www.
+ literaturhaus-muenchen.de/veranstaltung/der-kampf-in-den-koepfen-wuetend
+ e-jungs/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/der-kampf-in-den-
+ koepfen-wuetende-jungs/
+END:VEVENT
+END:VCALENDAR

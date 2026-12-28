@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-18-1900-die-traeume-die-wir-hatten-christiane-hoffmann-im@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270118T180000Z
+DTSTART:20270118T180000Z
+DTEND:20270118T190000Z
+SUMMARY:Die Träume\, die wir hatten: Christiane Hoffmann im Gespräch mi
+ t Karl Schlögel
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:20 €\nEnde nicht angegeben\nKarl Schlögel ist einer der be
+ deutendsten Osteuropahistoriker und Friedenspreisträger 2025. Er sprich
+ t mit der früheren Moskau-Korrespondentin Christiane Hoffmann über Rus
+ sland und die Ukraine.\nhttps://www.literaturhaus-muenchen.de/veranstalt
+ ung/die-traeume-die-wir-hatten/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/die-traeume-die-w
+ ir-hatten/
+END:VEVENT
+END:VCALENDAR

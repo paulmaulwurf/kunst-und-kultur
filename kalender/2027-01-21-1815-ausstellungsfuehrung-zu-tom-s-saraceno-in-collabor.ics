@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1815-ausstellungsfuehrung-zu-tom-s-saraceno-in-collabor@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270121T171500Z
+DTSTART:20270121T171500Z
+DTEND:20270121T181500Z
+SUMMARY:Ausstellungsführung zu „Tomás Saraceno in collaboration. Verw
+ obene Welten”
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, 80538 München
+DESCRIPTION:5 € plus Eintritt\nEnde nicht angegeben\nhttps://www.hausde
+ rkunst.de/veranstaltungen/ausstellungsf%C3%BChrung-zu-tom%C3%A1s-saracen
+ o-verwobene-welten-332024
+URL:https://www.hausderkunst.de/veranstaltungen/ausstellungsf%C3%BChrung-
+ zu-tom%C3%A1s-saraceno-verwobene-welten-332024
+END:VEVENT
+END:VCALENDAR

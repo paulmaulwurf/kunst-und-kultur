@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-17-1900-mein-roter-faden-ist-dein-knaeuel-lesung-mit-josef@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270217T180000Z
+DTSTART:20270217T180000Z
+DTEND:20270217T190000Z
+SUMMARY:Mein roter Faden ist dein Knäuel: Lesung mit Josef Brustmann
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/mein-roter-faden-ist-dein-knaeuel/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/mein-roter-faden-
+ ist-dein-knaeuel/
+END:VEVENT
+END:VCALENDAR

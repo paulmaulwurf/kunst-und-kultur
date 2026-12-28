@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-24-1900-frauenruheraum-lesung-mit-annett-groeschner@kunst-und
+ -kultur-muenchen
+DTSTAMP:20270224T180000Z
+DTSTART:20270224T180000Z
+DTEND:20270224T190000Z
+SUMMARY:Frauenruheraum: Lesung mit Annett Gröschner
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/frauenruheraum/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/frauenruheraum/
+END:VEVENT
+END:VCALENDAR

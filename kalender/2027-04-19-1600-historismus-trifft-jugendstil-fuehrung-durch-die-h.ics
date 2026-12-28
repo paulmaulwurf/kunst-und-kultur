@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-04-19-1600-historismus-trifft-jugendstil-fuehrung-durch-die-h@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270419T140000Z
+DTSTART:20270419T140000Z
+DTEND:20270419T150000Z
+SUMMARY:Historismus trifft Jugendstil: Führung durch die historischen Wo
+ hnräume der Familie von Parish
+LOCATION:Münchner Stadtmuseum\, St.-Jakobs-Platz 1\, 80331 München
+DESCRIPTION:Preis auf der Terminseite\nEnde nicht angegeben\nhttps://www.
+ muenchner-stadtmuseum.de/veranstaltungen/details/historismus-trifft-juge
+ ndstil-46890
+URL:https://www.muenchner-stadtmuseum.de/veranstaltungen/details/historis
+ mus-trifft-jugendstil-46890
+END:VEVENT
+END:VCALENDAR

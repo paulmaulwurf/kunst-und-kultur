@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-25-1900-vortrag-eine-stadt-erfindet-sich-neu-barcelona-und@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270125T180000Z
+DTSTART:20270125T180000Z
+DTEND:20270125T190000Z
+SUMMARY:Vortrag: Eine Stadt erfindet sich neu. Barcelona und die Architek
+ tur des Modernisme um 1900
+LOCATION:Instituto Cervantes\, Alfons-Goppel-Str. 7
+DESCRIPTION:Mit Mariàngels Fondevila i Guinart\nOrt: Instituto Cervantes
+ \, Alfons-Goppel-Str. 7 · auf Katalanisch mit deutscher Übersetzung\, 
+ Anmeldung nötig\nEintritt frei\nEnde nicht angegeben\nMariàngels Fonde
+ vila ist Kuratorin am Museu Nacional d’Art de Catalunya in Barcelona. 
+ Sie zeigt\, wie Gaudí und seine Kollegen die Stadt um 1900 neu erfanden
+ .\nhttps://www.kunsthalle-muc.de/kalender/
+URL:https://www.kunsthalle-muc.de/kalender/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11-1830-kurator-innenfuehrung-barcelona-moderna@kunst-und-kul
+ tur-muenchen
+DTSTAMP:20270111T173000Z
+DTSTART:20270111T173000Z
+DTEND:20270111T183000Z
+SUMMARY:Kurator:innenführung: Barcelona moderna
+LOCATION:Kunsthalle München\, Theatinerstraße 8\, 80333 München
+DESCRIPTION:beim letzten Abruf ausgebucht\n7 € plus Eintritt\nEnde nich
+ t angegeben\nhttps://www.kunsthalle-muc.de/kalender/
+URL:https://www.kunsthalle-muc.de/kalender/
+END:VEVENT
+END:VCALENDAR

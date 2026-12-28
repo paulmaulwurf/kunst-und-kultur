@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-06-1130-what-the-city-perspektiven-unserer-stadt-mvhs-fueh@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270106T103000Z
+DTSTART:20270106T103000Z
+DTEND:20270106T113000Z
+SUMMARY:What the City. Perspektiven unserer Stadt: MVHS-Führung
+LOCATION:Münchner Stadtmuseum\, St.-Jakobs-Platz 1\, 80331 München
+DESCRIPTION:Preis auf der Terminseite\nEnde nicht angegeben\nhttps://www.
+ muenchner-stadtmuseum.de/veranstaltungen/details/what-the-city-perspekti
+ ven-unserer-stadt-46598-1-1-1-1-1-1
+URL:https://www.muenchner-stadtmuseum.de/veranstaltungen/details/what-the
+ -city-perspektiven-unserer-stadt-46598-1-1-1-1-1-1
+END:VEVENT
+END:VCALENDAR

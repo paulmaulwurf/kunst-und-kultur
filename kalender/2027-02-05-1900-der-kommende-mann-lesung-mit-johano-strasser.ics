@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-05-1900-der-kommende-mann-lesung-mit-johano-strasser@kunst-un
+ d-kultur-muenchen
+DTSTAMP:20270205T180000Z
+DTSTART:20270205T180000Z
+DTEND:20270205T190000Z
+SUMMARY:Der kommende Mann: Lesung mit Johano Strasser
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/der-kommende-mann/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/der-kommende-mann
+ /
+END:VEVENT
+END:VCALENDAR

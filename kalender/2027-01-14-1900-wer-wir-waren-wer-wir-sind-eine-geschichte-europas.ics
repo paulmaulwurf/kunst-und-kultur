@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1900-wer-wir-waren-wer-wir-sind-eine-geschichte-europas@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270114T180000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T190000Z
+SUMMARY:Wer wir waren\, wer wir sind. Eine Geschichte Europas: Ein Abend 
+ mit Géraldine Schwarz
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/wer-wir-waren-wer-wir-sind-eine-geschichte-europas/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/wer-wir-waren-wer
+ -wir-sind-eine-geschichte-europas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-1900-die-zukunft-ist-frieden-ein-abend-mit-aziz-abu-sar@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270113T180000Z
+DTSTART:20270113T180000Z
+DTEND:20270113T190000Z
+SUMMARY:Die Zukunft ist Frieden: Ein Abend mit Aziz Abu Sarah & Maoz Inon
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/die-zukunft-ist-frieden/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/die-zukunft-ist-f
+ rieden/
+END:VEVENT
+END:VCALENDAR

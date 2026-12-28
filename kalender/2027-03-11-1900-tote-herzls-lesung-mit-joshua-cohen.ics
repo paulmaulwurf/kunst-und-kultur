@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-11-1900-tote-herzls-lesung-mit-joshua-cohen@kunst-und-kultur-
+ muenchen
+DTSTAMP:20270311T180000Z
+DTSTART:20270311T180000Z
+DTEND:20270311T190000Z
+SUMMARY:Tote Herzls: Lesung mit Joshua Cohen
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:Preis auf der Terminseite\nEnde nicht angegeben\nhttps://www.
+ literaturhaus-muenchen.de/veranstaltung/tote-herzls/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/tote-herzls/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-18-1700-von-ewigkeit-zu-ewigkeit-sakralbauten-neu-denken@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270118T160000Z
+DTSTART:20270118T160000Z
+DTEND:20270118T170000Z
+SUMMARY:Von Ewigkeit zu Ewigkeit. Sakralbauten neu denken
+LOCATION:DG Kunstraum\, Finkenstraße 4\, 80333 München
+DESCRIPTION:Mit Bernardo Bader und Uta Graff\nEnde nicht angegeben\nhttps
+ ://www.dg-kunstraum.de/neujahrs-empfang-von-ewigkeit-zu-ewigkeit-sakralb
+ auten-neu-denken-montag-18-januar-2027-18-uhr/
+URL:https://www.dg-kunstraum.de/neujahrs-empfang-von-ewigkeit-zu-ewigkeit
+ -sakralbauten-neu-denken-montag-18-januar-2027-18-uhr/
+END:VEVENT
+END:VCALENDAR

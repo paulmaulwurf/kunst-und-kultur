@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-13-1000-our-br00d-studientag@kunst-und-kultur-muenchen
+DTSTAMP:20270213T090000Z
+DTSTART:20270213T090000Z
+DTEND:20270213T100000Z
+SUMMARY:OUR BR00D. Studientag
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, 80538 München
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.hausderkunst
+ .de/veranstaltungen/our-brood-study-day-335511
+URL:https://www.hausderkunst.de/veranstaltungen/our-brood-study-day-33551
+ 1
+END:VEVENT
+END:VCALENDAR

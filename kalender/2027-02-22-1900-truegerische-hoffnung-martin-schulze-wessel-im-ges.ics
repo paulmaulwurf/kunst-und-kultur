@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-22-1900-truegerische-hoffnung-martin-schulze-wessel-im-ges@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270222T180000Z
+DTSTART:20270222T180000Z
+DTEND:20270222T190000Z
+SUMMARY:Trügerische Hoffnung: Martin Schulze Wessel im Gespräch mit Sus
+ anne Petersohn
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/truegerische-hoffnung/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/truegerische-hoff
+ nung/
+END:VEVENT
+END:VCALENDAR

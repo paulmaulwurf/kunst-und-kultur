@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1800-the-berg-spur-ausstellungsrundgang@kunst-und-kultur-m
+ uenchen
+DTSTAMP:20270121T170000Z
+DTSTART:20270121T170000Z
+DTEND:20270121T180000Z
+SUMMARY:The BERG. Spur: Ausstellungsrundgang
+LOCATION:DG Kunstraum\, Finkenstraße 4\, 80333 München
+DESCRIPTION:Mit Benita Meißner\nEnde nicht angegeben\nhttps://www.dg-kun
+ straum.de/the-berg-spur-ausstellungsrundgang-dienstag-24-november-2026-1
+ 8-uhr-donnerstag-21-januar-2027-1830-uhr
+URL:https://www.dg-kunstraum.de/the-berg-spur-ausstellungsrundgang-dienst
+ ag-24-november-2026-18-uhr-donnerstag-21-januar-2027-1830-uhr
+END:VEVENT
+END:VCALENDAR

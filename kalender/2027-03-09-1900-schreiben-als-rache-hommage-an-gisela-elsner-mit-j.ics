@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-1900-schreiben-als-rache-hommage-an-gisela-elsner-mit-j@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270309T180000Z
+DTSTART:20270309T180000Z
+DTEND:20270309T190000Z
+SUMMARY:Schreiben als Rache: Hommage an Gisela Elsner mit Jovana Reisinge
+ r und Christine Künzel
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.muenchner-st
+ adtbibliothek.de/veranstaltungen/details/schreiben-als-rache-47755
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/schr
+ eiben-als-rache-47755
+END:VEVENT
+END:VCALENDAR

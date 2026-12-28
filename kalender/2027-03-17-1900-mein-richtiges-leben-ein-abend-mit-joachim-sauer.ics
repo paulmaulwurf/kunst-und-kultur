@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-17-1900-mein-richtiges-leben-ein-abend-mit-joachim-sauer@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270317T180000Z
+DTSTART:20270317T180000Z
+DTEND:20270317T190000Z
+SUMMARY:Mein richtiges Leben: Ein Abend mit Joachim Sauer
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:Preis auf der Terminseite\nEnde nicht angegeben\nhttps://www.
+ literaturhaus-muenchen.de/veranstaltung/mein-richtiges-leben/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/mein-richtiges-le
+ ben/
+END:VEVENT
+END:VCALENDAR

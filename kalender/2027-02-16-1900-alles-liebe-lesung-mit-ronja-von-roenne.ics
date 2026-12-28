@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-1900-alles-liebe-lesung-mit-ronja-von-roenne@kunst-und-kul
+ tur-muenchen
+DTSTAMP:20270216T180000Z
+DTSTART:20270216T180000Z
+DTEND:20270216T190000Z
+SUMMARY:Alles Liebe: Lesung mit Ronja von Rönne
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/alles-liebe/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/alles-liebe/
+END:VEVENT
+END:VCALENDAR

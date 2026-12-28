@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-27-1900-schleifen-lesung-gespraech-mit-elias-hirschl@kunst-un
+ d-kultur-muenchen
+DTSTAMP:20270127T180000Z
+DTSTART:20270127T180000Z
+DTEND:20270127T190000Z
+SUMMARY:Schleifen: Lesung & Gespräch mit Elias Hirschl
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:16 €\nEnde nicht angegeben\nhttps://www.literaturhaus-muenc
+ hen.de/veranstaltung/schleifen/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/schleifen/
+END:VEVENT
+END:VCALENDAR

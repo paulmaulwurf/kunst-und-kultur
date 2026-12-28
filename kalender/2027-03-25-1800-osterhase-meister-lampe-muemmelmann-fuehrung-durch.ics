@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-25-1800-osterhase-meister-lampe-muemmelmann-fuehrung-durch@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270325T170000Z
+DTSTART:20270325T170000Z
+DTEND:20270325T180000Z
+SUMMARY:Osterhase\, Meister Lampe\, Mümmelmann: Führung durch die Studi
+ oausstellung
+LOCATION:Bayerisches Nationalmuseum\, Prinzregentenstraße 3\, 80538 Mün
+ chen
+DESCRIPTION:Mit Dr. Katharina Hantschmann\nNur Museumseintritt\nhttps://w
+ ww.bayerisches-nationalmuseum.de/veranstaltungen/osterhase-meister-lampe
+ -mummelmann
+URL:https://www.bayerisches-nationalmuseum.de/veranstaltungen/osterhase-m
+ eister-lampe-mummelmann
+END:VEVENT
+END:VCALENDAR

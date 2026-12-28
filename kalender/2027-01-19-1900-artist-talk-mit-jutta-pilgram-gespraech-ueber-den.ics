@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-19-1900-artist-talk-mit-jutta-pilgram-gespraech-ueber-den@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270119T180000Z
+DTSTART:20270119T180000Z
+DTEND:20270119T193000Z
+SUMMARY:Artist Talk mit Jutta Pilgram: Gespräch über den Comic »Glaub 
+ mir« mit Michael Schleicher
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.muenchner-stadtbibliothek.de/veran
+ staltungen/details/artist-talk-mit-jutta-pilgram-45232
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/arti
+ st-talk-mit-jutta-pilgram-45232
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-1130-mvhs-fuehrung-durch-die-sonderausstellung-kabuki-s@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270214T103000Z
+DTSTART:20270214T103000Z
+DTEND:20270214T113000Z
+SUMMARY:MVHS-Führung durch die Sonderausstellung Kabuki. Schauspiel\, Dr
+ ucke\, Fankultur
+LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München
+DESCRIPTION:6 € plus Eintritt\nEnde nicht angegeben\nhttps://www.museum
+ -fuenf-kontinente.de/programm/kalender/2027/februar/mvhs-fuehrung-sonder
+ ausstellung-kabuki-februar-2027
+URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2027/februar
+ /mvhs-fuehrung-sonderausstellung-kabuki-februar-2027
+END:VEVENT
+END:VCALENDAR

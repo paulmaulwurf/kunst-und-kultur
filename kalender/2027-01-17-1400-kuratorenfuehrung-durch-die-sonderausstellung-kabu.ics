@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-17-1400-kuratorenfuehrung-durch-die-sonderausstellung-kabu@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270117T130000Z
+DTSTART:20270117T130000Z
+DTEND:20270117T140000Z
+SUMMARY:Kuratorenführung durch die Sonderausstellung Kabuki. Schauspiel\
+ , Drucke\, Fankultur
+LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München
+DESCRIPTION:Mit Dr. Klaus J. Friese\nbeim letzten Abruf ausgebucht\n6 €
+  plus Eintritt\nEnde nicht angegeben\nhttps://www.museum-fuenf-kontinent
+ e.de/programm/kalender/2027/januar/kuratorenfuehrung-sonderausstellung-k
+ abuki-januar
+URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/
+ kuratorenfuehrung-sonderausstellung-kabuki-januar
+END:VEVENT
+END:VCALENDAR

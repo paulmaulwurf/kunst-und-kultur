@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-1400-highlight-fuehrung-durch-das-museum-fuenf-kontinen@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270124T130000Z
+DTSTART:20270124T130000Z
+DTEND:20270124T140000Z
+SUMMARY:Highlight-Führung durch das Museum Fünf Kontinente
+LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München
+DESCRIPTION:Mit Luisa Marten-Paschall\n6 € plus Eintritt\nEnde nicht an
+ gegeben\nhttps://www.museum-fuenf-kontinente.de/programm/kalender/2027/j
+ anuar/highlight-fuehrung-ganzes-haus-januar-2027
+URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/
+ highlight-fuehrung-ganzes-haus-januar-2027
+END:VEVENT
+END:VCALENDAR

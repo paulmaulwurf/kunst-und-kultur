@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-03-1815-vortrag-original-oder-faelschung-strategien-und-en@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270203T171500Z
+DTSTART:20270203T171500Z
+DTEND:20270203T183000Z
+SUMMARY:Vortrag: Original oder Fälschung? Strategien und Entlarvung gef
+ älschter Kunst
+LOCATION:Zentralinstitut für Kunstgeschichte\, Katharina-von-Bora-Straß
+ e 10\, 80333 München
+DESCRIPTION:Mit Prof. Henry Keazor\nEintritt frei\nHenry Keazor hat mehre
+ re Bücher über Kunstfälschung geschrieben\, zuletzt „Täuschend ech
+ t!“. Er erklärt\, wie Fälscher vorgehen und wie man sie überführt.
+ \nhttps://www.zikg.eu/aktuelles/veranstaltungen/2027/vortrag-henry-keazo
+ r-original-oder-faelschung-strategien-und-entlarvung-gefaelschter-kunst
+URL:https://www.zikg.eu/aktuelles/veranstaltungen/2027/vortrag-henry-keaz
+ or-original-oder-faelschung-strategien-und-entlarvung-gefaelschter-kunst
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-13-1630-fuehrung-mein-eigen-mein-schatz-kunst-in-illustrie@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270113T153000Z
+DTSTART:20270113T153000Z
+DTEND:20270113T163000Z
+SUMMARY:Führung: „Mein Eigen\, mein Schatz“ – Kunst in illustriert
+ en Sammlungskatalogen seit 1500
+LOCATION:Zentralinstitut für Kunstgeschichte\, Katharina-von-Bora-Straß
+ e 10\, 80333 München
+DESCRIPTION:Mit Ulrich Pfisterer\nEintritt frei\nhttps://www.zikg.eu/aktu
+ elles/veranstaltungen/2027/fuehrung-mein-eigen-mein-schatz-kunst-in-illu
+ strierten-sammlungskatalogen-seit-1500-januar%20I
+URL:https://www.zikg.eu/aktuelles/veranstaltungen/2027/fuehrung-mein-eige
+ n-mein-schatz-kunst-in-illustrierten-sammlungskatalogen-seit-1500-januar
+ %20I
+END:VEVENT
+END:VCALENDAR

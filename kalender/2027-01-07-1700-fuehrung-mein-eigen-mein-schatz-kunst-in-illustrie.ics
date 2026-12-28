@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-1700-fuehrung-mein-eigen-mein-schatz-kunst-in-illustrie@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270107T160000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T170000Z
+SUMMARY:Führung: „Mein Eigen\, mein Schatz“ – Kunst in illustriert
+ en Sammlungskatalogen seit 1500
+LOCATION:Zentralinstitut für Kunstgeschichte\, Katharina-von-Bora-Straß
+ e 10\, 80333 München
+DESCRIPTION:Mit Anna Carrarini und Lavinia Otters\nEintritt frei\nhttps:/
+ /www.zikg.eu/aktuelles/veranstaltungen/2027/fuehrung-mein-eigen-mein-sch
+ atz-kunst-in-illustrierten-sammlungskatalogen-seit-1500-Januar
+URL:https://www.zikg.eu/aktuelles/veranstaltungen/2027/fuehrung-mein-eige
+ n-mein-schatz-kunst-in-illustrierten-sammlungskatalogen-seit-1500-Januar
+END:VEVENT
+END:VCALENDAR

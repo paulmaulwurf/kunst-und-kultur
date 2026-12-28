@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-1800-sneakpeak-archivalienschau-das-archiv-salamander@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270225T170000Z
+DTSTART:20270225T170000Z
+DTEND:20270225T180000Z
+SUMMARY:SneakPeak-Archivalienschau: Das Archiv Salamander
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.muenchner-stadtbibliothek.de/veran
+ staltungen/details/sneakpeak-archivalienschau-47619
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/snea
+ kpeak-archivalienschau-47619
+END:VEVENT
+END:VCALENDAR

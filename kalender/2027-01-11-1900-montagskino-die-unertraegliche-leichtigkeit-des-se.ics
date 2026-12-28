@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-11-1900-montagskino-die-unertraegliche-leichtigkeit-des-se@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270111T180000Z
+DTSTART:20270111T180000Z
+DTEND:20270111T190000Z
+SUMMARY:MONTAGSKINO: ›Die unerträgliche Leichtigkeit des Seins‹: Ein
+  Film von Philip Kaufman nach dem Roman von Milan Kundera
+LOCATION:Literaturhaus\, Salvatorplatz 1\, 80333 München
+DESCRIPTION:Anmeldung nötig\nEintritt frei\nEnde nicht angegeben\nhttps:
+ //www.literaturhaus-muenchen.de/veranstaltung/montagskino-die-unertraegl
+ iche-leichtigkeit-des-seins/
+URL:https://www.literaturhaus-muenchen.de/veranstaltung/montagskino-die-u
+ nertraegliche-leichtigkeit-des-seins/
+END:VEVENT
+END:VCALENDAR

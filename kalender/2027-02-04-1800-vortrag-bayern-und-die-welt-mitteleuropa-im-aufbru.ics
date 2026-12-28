@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-1800-vortrag-bayern-und-die-welt-mitteleuropa-im-aufbru@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270204T170000Z
+DTSTART:20270204T170000Z
+DTEND:20270204T180000Z
+SUMMARY:Vortrag: Bayern und die Welt – Mitteleuropa im Aufbruch zur Zei
+ t von Stonehenge
+LOCATION:Archäologische Staatssammlung\, Lerchenfeldstraße 2\, 80538 M
+ ünchen
+DESCRIPTION:Mit Dr. Ken Massy\n5 €\nEnde nicht angegeben\nhttps://www.a
+ rchaeologie.bayern/programm/vortrag/
+URL:https://www.archaeologie.bayern/programm/vortrag/
+END:VEVENT
+END:VCALENDAR

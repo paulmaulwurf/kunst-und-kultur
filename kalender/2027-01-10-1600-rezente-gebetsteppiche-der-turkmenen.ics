@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-1600-rezente-gebetsteppiche-der-turkmenen@kunst-und-kultur
+ -muenchen
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T160000Z
+SUMMARY:Rezente Gebetsteppiche der Turkmenen
+LOCATION:Museum Fünf Kontinente\, Maximilianstraße 42\, 80538 München
+DESCRIPTION:Mit Prof. Dr. Jürgen Wasim Frembgen\n10 €\nEnde nicht ange
+ geben\nJürgen Wasim Frembgen leitete die Orient-Abteilung des Museums u
+ nd hat in Iran und Pakistan geforscht. Ein enges Thema\, erklärt von ei
+ nem\, der es vor Ort erlebt hat.\nhttps://www.museum-fuenf-kontinente.de
+ /programm/kalender/2027/januar/rezente-gebetsteppiche-turkmenen-iran-jue
+ rgen-wasim-frembgen
+URL:https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/
+ rezente-gebetsteppiche-turkmenen-iran-juergen-wasim-frembgen
+END:VEVENT
+END:VCALENDAR

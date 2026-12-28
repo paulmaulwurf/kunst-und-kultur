@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-1430-literatur-haltung-rachel-salamanders-archiv-ausste@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270102T133000Z
+DTSTART:20270102T133000Z
+DTEND:20270102T143000Z
+SUMMARY:Literatur & Haltung. Rachel Salamanders Archiv: Ausstellungsführ
+ ung
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nhttps://www.muenchner-stadtbibliothek.de/veran
+ staltungen/details/literatur-haltung-rachel-salamanders-archiv-47745
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/lite
+ ratur-haltung-rachel-salamanders-archiv-47745
+END:VEVENT
+END:VCALENDAR

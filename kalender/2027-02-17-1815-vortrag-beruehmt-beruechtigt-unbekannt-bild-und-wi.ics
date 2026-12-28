@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-17-1815-vortrag-beruehmt-beruechtigt-unbekannt-bild-und-wi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270217T171500Z
+DTSTART:20270217T171500Z
+DTEND:20270217T183000Z
+SUMMARY:Vortrag: Berühmt\, berüchtigt\, unbekannt. Bild- und Wissensges
+ chichte des Chamäleons in der Frühen Neuzeit
+LOCATION:Zentralinstitut für Kunstgeschichte\, Katharina-von-Bora-Straß
+ e 10\, 80333 München
+DESCRIPTION:Mit Markus Rath\nEintritt frei\nhttps://www.zikg.eu/aktuelles
+ /veranstaltungen/2027/vortrag-markus-rath-beruehmt-beruechtigt-unbekannt
+ -bild-und-wissensgeschichte-des-chamaeleons-in-der-fruehen-neuzeit
+URL:https://www.zikg.eu/aktuelles/veranstaltungen/2027/vortrag-markus-rat
+ h-beruehmt-beruechtigt-unbekannt-bild-und-wissensgeschichte-des-chamaele
+ ons-in-der-fruehen-neuzeit
+END:VEVENT
+END:VCALENDAR

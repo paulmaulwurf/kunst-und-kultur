@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-18-1900-und-neuerdings-auch-fuer-den-fuehrer-taetig-der-bi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270318T180000Z
+DTSTART:20270318T180000Z
+DTEND:20270318T190000Z
+SUMMARY:»und neuerdings auch für den Führer tätig« – Der Bidlhauer
+  Ernst Andreas Rauch: Ein Gespräch mit Kuratorin Sylvia Schütz und Ell
+ en Bošnjak
+LOCATION:Monacensia\, Maria-Theresia-Straße 23\, 81675 München
+DESCRIPTION:Eintritt frei\nEnde nicht angegeben\nhttps://www.muenchner-st
+ adtbibliothek.de/veranstaltungen/details/und-neuerdings-auch-fuer-den-fu
+ ehrer-taetig-der-bidlhauer-ernst-andreas-rauch-48186
+URL:https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/und-
+ neuerdings-auch-fuer-den-fuehrer-taetig-der-bidlhauer-ernst-andreas-rauc
+ h-48186
+END:VEVENT
+END:VCALENDAR
