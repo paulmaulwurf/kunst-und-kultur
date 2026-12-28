@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-28-1800-vernissage-dialogues-ii-frida-kato-mariam-odisheli@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270128T170000Z
+DTSTART:20270128T170000Z
+DTEND:20270128T200000Z
+SUMMARY:Vernissage: Dialogues II – Frida Kato\, Mariam Odishelidze und 
+ Guram Shavdia
+LOCATION:Galerie Filser & Gräf\, Galeriestr. 6\, 80539 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/dialogues-ii-frida-ka
+ to-mariam-odishelidze-und-guram-shavdia/
+URL:https://openart-munich.de/veranstaltung/dialogues-ii-frida-kato-maria
+ m-odishelidze-und-guram-shavdia/
+END:VEVENT
+END:VCALENDAR

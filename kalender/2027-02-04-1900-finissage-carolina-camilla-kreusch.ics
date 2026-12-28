@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-1900-finissage-carolina-camilla-kreusch@kunst-und-kultur-m
+ uenchen
+DTSTAMP:20270204T180000Z
+DTSTART:20270204T180000Z
+DTEND:20270204T210000Z
+SUMMARY:Finissage: Carolina Camilla Kreusch
+LOCATION:Artothek & Bildersaal\, Burgstraße 4\, 80331 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/carolina-camilla-kreu
+ sch/
+URL:https://openart-munich.de/veranstaltung/carolina-camilla-kreusch/
+END:VEVENT
+END:VCALENDAR

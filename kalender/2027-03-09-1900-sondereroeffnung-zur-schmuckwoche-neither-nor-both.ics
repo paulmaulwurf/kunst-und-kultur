@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-09-1900-sondereroeffnung-zur-schmuckwoche-neither-nor-both@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270309T180000Z
+DTSTART:20270309T180000Z
+DTEND:20270309T190000Z
+SUMMARY:Sondereröffnung zur Schmuckwoche: neither/nor\, both/and
+LOCATION:Kunstarkaden\, Sparkassenstraße 3\, 80331 München
+DESCRIPTION:Ende nicht angegeben\nhttps://kunstarkaden-muenchen.de/ausste
+ llungen/neither-nor-both-and/
+URL:https://kunstarkaden-muenchen.de/ausstellungen/neither-nor-both-and/
+END:VEVENT
+END:VCALENDAR

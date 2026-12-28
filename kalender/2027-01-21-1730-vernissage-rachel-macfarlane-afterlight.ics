@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1730-vernissage-rachel-macfarlane-afterlight@kunst-und-kul
+ tur-muenchen
+DTSTAMP:20270121T163000Z
+DTSTART:20270121T163000Z
+DTEND:20270121T180000Z
+SUMMARY:Vernissage: Rachel MacFarlane – Afterlight
+LOCATION:american contemporary art gallery\, Maximiliansstraße 29\, 8053
+ 9 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/rachel-macfarlane-aft
+ erlight/
+URL:https://openart-munich.de/veranstaltung/rachel-macfarlane-afterlight/
+END:VEVENT
+END:VCALENDAR

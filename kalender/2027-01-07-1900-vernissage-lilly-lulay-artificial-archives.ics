@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-1900-vernissage-lilly-lulay-artificial-archives@kunst-und-
+ kultur-muenchen
+DTSTAMP:20270107T180000Z
+DTSTART:20270107T180000Z
+DTEND:20270107T190000Z
+SUMMARY:Vernissage: Lilly Lulay. Artificial Archives
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, 80538 München
+DESCRIPTION:Ende nicht angegeben\nhttps://www.in-muenchen.de/events/lilly
+ -lulay-artificial-archives.html
+URL:https://www.in-muenchen.de/events/lilly-lulay-artificial-archives.htm
+ l
+END:VEVENT
+END:VCALENDAR

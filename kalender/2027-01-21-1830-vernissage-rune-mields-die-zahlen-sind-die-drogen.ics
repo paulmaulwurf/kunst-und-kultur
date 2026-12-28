@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1830-vernissage-rune-mields-die-zahlen-sind-die-drogen@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270121T173000Z
+DTSTART:20270121T173000Z
+DTEND:20270121T193000Z
+SUMMARY:Vernissage: RUNE MIELDS – Die Zahlen sind die Drogen
+LOCATION:Galerie Carol Johnssen\, Königinstr. 27\, 80539 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/rune-mields-die-zahle
+ n-sind-die-drogen/
+URL:https://openart-munich.de/veranstaltung/rune-mields-die-zahlen-sind-d
+ ie-drogen/
+END:VEVENT
+END:VCALENDAR

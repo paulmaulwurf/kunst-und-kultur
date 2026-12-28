@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-1800-vernissage-aniko-boda@kunst-und-kultur-muenchen
+DTSTAMP:20270225T170000Z
+DTSTART:20270225T170000Z
+DTEND:20270225T200000Z
+SUMMARY:Vernissage: Aniko Boda
+LOCATION:Art Affair München\, Hackenstr. 5\, 80331 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/aniko-boda/
+URL:https://openart-munich.de/veranstaltung/aniko-boda/
+END:VEVENT
+END:VCALENDAR

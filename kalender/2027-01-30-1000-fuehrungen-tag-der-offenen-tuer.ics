@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-1000-fuehrungen-tag-der-offenen-tuer@kunst-und-kultur-muen
+ chen
+DTSTAMP:20270130T090000Z
+DTSTART:20270130T090000Z
+DTEND:20270130T160000Z
+SUMMARY:Führungen: Tag der Offenen Tür
+LOCATION:Archiv Geiger\, Muttenthalerstr. 26\, 81477 München
+DESCRIPTION:11:00 Uhr Familienführung. Eltern und Kinder erkunden zusamm
+ en auf einem gemeinsamen Rundgang durch das Archiv die farbenfrohe Welt 
+ rund um Rupprecht Geiger\, 13 und 15 Uhr Öffentliche Führung\nhttps://
+ openart-munich.de/veranstaltung/ein-rotabend-fuer-rupprecht-geiger-2/
+URL:https://openart-munich.de/veranstaltung/ein-rotabend-fuer-rupprecht-g
+ eiger-2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-1830-vernissage-dana-greiner-die-taube-orlando@kunst-und-k
+ ultur-muenchen
+DTSTAMP:20270120T173000Z
+DTSTART:20270120T173000Z
+DTEND:20270120T200000Z
+SUMMARY:Vernissage: Dana Greiner – Die Taube Orlando
+LOCATION:KUNZT66\, TÜRKENSTR. 66\, 80799 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/dana-greiner-die-taub
+ e-orlando/
+URL:https://openart-munich.de/veranstaltung/dana-greiner-die-taube-orland
+ o/
+END:VEVENT
+END:VCALENDAR

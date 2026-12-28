@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-1800-kuenstlerfuehrung-fake-noise-true-image@kunst-und-kul
+ tur-muenchen
+DTSTAMP:20270216T170000Z
+DTSTART:20270216T170000Z
+DTEND:20270216T180000Z
+SUMMARY:Künstlerführung: Fake Noise\, True Image
+LOCATION:Pasinger Fabrik\, August-Exter-Straße 1\, 81245 München
+DESCRIPTION:Mit Greulix Schrank\n5 € plus Eintritt\nEnde nicht angegebe
+ n\nhttps://pasinger-fabrik.de/veranstaltung/fake-noise-true-image/2027-0
+ 2-16/
+URL:https://pasinger-fabrik.de/veranstaltung/fake-noise-true-image/2027-0
+ 2-16/
+END:VEVENT
+END:VCALENDAR

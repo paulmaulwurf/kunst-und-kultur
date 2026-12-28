@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-1800-reden-ueber-kunst-80-jahre-bbk-muenchen-und-oberba@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270107T170000Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:Reden über Kunst: 80 Jahre BBK München und Oberbayern – BBK M
+ ITGLIEDER STELLEN AUS 2026
+LOCATION:Galerie der Künstler*innen\, Maximilianstr. 42\, 80538 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/80-jahre-bbk-muenchen
+ -und-oberbayern-bbk-mitglieder-stellen-aus-2026/
+URL:https://openart-munich.de/veranstaltung/80-jahre-bbk-muenchen-und-obe
+ rbayern-bbk-mitglieder-stellen-aus-2026/
+END:VEVENT
+END:VCALENDAR

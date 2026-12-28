@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-1700-kuratorinnenfuehrung-photography-in-flux-20-years@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270225T160000Z
+DTSTART:20270225T160000Z
+DTEND:20270225T180000Z
+SUMMARY:Kuratorinnenführung: Photography in Flux. 20 Years C/O Berlin Ta
+ lent Award
+LOCATION:Alexander Tutsek-Stiftung\, Georg-Muche-Str. 4\, 80807 München
+DESCRIPTION:Mit Veronika Epple\, C/O Berlin\nhttps://openart-munich.de/ve
+ ranstaltung/photography-in-flux-20-years-c-o-berlin-talent-award-14/
+URL:https://openart-munich.de/veranstaltung/photography-in-flux-20-years-
+ c-o-berlin-talent-award-14/
+END:VEVENT
+END:VCALENDAR

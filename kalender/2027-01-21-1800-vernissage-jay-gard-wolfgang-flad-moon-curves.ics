@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1800-vernissage-jay-gard-wolfgang-flad-moon-curves@kunst-u
+ nd-kultur-muenchen
+DTSTAMP:20270121T170000Z
+DTSTART:20270121T170000Z
+DTEND:20270121T190000Z
+SUMMARY:Vernissage: Jay Gard | Wolfgang Flad\, Moon & Curves
+LOCATION:SMUDAJESCHECK GALERIE\, Augustenstr. 48\, 80333 München
+DESCRIPTION:in Anwesenheit der beiden Künstler\nhttps://openart-munich.d
+ e/veranstaltung/jay-gard-wolfgang-flad-moon-curves/
+URL:https://openart-munich.de/veranstaltung/jay-gard-wolfgang-flad-moon-c
+ urves/
+END:VEVENT
+END:VCALENDAR

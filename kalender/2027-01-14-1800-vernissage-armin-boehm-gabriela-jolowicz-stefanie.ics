@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1800-vernissage-armin-boehm-gabriela-jolowicz-stefanie@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270114T170000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T203000Z
+SUMMARY:Vernissage: Armin Böhm\, Gabriela Jolowicz\, Stefanie Hofer\, St
+ ephan Huber\, Steffen Kern und Christian Horacio Probst – BASISLAGER
+LOCATION:Ping Rodach contemporary\, Schellingstr. 25\, 80799 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/armin-boehm-gabriela-
+ jolowicz-stefanie-hofer-stephan-huber-steffen-kern-und-christian-horacio
+ -probst-basislager/
+URL:https://openart-munich.de/veranstaltung/armin-boehm-gabriela-jolowicz
+ -stefanie-hofer-stephan-huber-steffen-kern-und-christian-horacio-probst-
+ basislager/
+END:VEVENT
+END:VCALENDAR

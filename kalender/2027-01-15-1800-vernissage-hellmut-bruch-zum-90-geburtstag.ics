@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-15-1800-vernissage-hellmut-bruch-zum-90-geburtstag@kunst-und-
+ kultur-muenchen
+DTSTAMP:20270115T170000Z
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+SUMMARY:Vernissage: Hellmut Bruch. Zum 90. Geburtstag
+LOCATION:Galerie Renate Bender\, Türkenstraße 11\, 80333 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/hellmut-bruch-zum-90-
+ geburtstag/
+URL:https://openart-munich.de/veranstaltung/hellmut-bruch-zum-90-geburtst
+ ag/
+END:VEVENT
+END:VCALENDAR

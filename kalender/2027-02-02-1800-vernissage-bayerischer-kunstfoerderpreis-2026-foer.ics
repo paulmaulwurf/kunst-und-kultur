@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-1800-vernissage-bayerischer-kunstfoerderpreis-2026-foer@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270202T170000Z
+DTSTART:20270202T170000Z
+DTEND:20270202T210000Z
+SUMMARY:Vernissage: BAYERISCHER KUNSTFÖRDERPREIS 2026 / FÖRDERPREIS DES
+  BBK MÜNCHEN UND OBERBAYERN 2027
+LOCATION:Galerie der Künstler*innen\, Maximilianstr. 42\, 80538 München
+DESCRIPTION:Eintritt frei\, Begrüßung: 19:00 Uhr Corbinian Böhm (Vorst
+ andsvorsitz BBK München und Oberbayern)\nEintritt frei\nhttps://openart
+ -munich.de/veranstaltung/bayerischer-kunstfoerderpreis-2026-foerderpreis
+ -des-bbk-muenchen-und-oberbayern-2027/
+URL:https://openart-munich.de/veranstaltung/bayerischer-kunstfoerderpreis
+ -2026-foerderpreis-des-bbk-muenchen-und-oberbayern-2027/
+END:VEVENT
+END:VCALENDAR

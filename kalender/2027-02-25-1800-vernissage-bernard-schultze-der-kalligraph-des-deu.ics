@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-25-1800-vernissage-bernard-schultze-der-kalligraph-des-deu@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270225T170000Z
+DTSTART:20270225T170000Z
+DTEND:20270225T200000Z
+SUMMARY:Vernissage: Bernard Schultze – der Kalligraph des deutschen Inf
+ ormel
+LOCATION:Braun-Falco Galerie\, Nymphenburger Str. 22\, 80335 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/bernard-schultze-der-
+ kalligraph-des-deutschen-informel/
+URL:https://openart-munich.de/veranstaltung/bernard-schultze-der-kalligra
+ ph-des-deutschen-informel/
+END:VEVENT
+END:VCALENDAR

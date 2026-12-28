@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-19-1800-fuehrung-fashion-bruce-gilden-martin-parr@kunst-und-k
+ ultur-muenchen
+DTSTAMP:20270219T170000Z
+DTSTART:20270219T170000Z
+DTEND:20270219T183000Z
+SUMMARY:Führung: Fashion. Bruce Gilden & Martin Parr
+LOCATION:Kunstfoyer\, Thierschplatz 6\, 80538 München
+DESCRIPTION:Mit Hans-Michael Koetzle\nEintritt frei\nhttps://www.versiche
+ rungskammer-kulturstiftung.de/kunstfoyer/veranstaltungen/fuehrungen-durc
+ h-die-ausstellung-fashion-bruce-gilden-martin-parr/
+URL:https://www.versicherungskammer-kulturstiftung.de/kunstfoyer/veransta
+ ltungen/fuehrungen-durch-die-ausstellung-fashion-bruce-gilden-martin-par
+ r/
+END:VEVENT
+END:VCALENDAR

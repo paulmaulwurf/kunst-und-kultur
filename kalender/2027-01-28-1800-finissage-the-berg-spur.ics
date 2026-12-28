@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-28-1800-finissage-the-berg-spur@kunst-und-kultur-muenchen
+DTSTAMP:20270128T170000Z
+DTSTART:20270128T170000Z
+DTEND:20270128T180000Z
+SUMMARY:Finissage: The BERG. Spur
+LOCATION:DG Kunstraum\, Finkenstraße 4\, 80333 München
+DESCRIPTION:Ende nicht angegeben\nhttps://www.dg-kunstraum.de/spur-the-be
+ rg/
+URL:https://www.dg-kunstraum.de/spur-the-berg/
+END:VEVENT
+END:VCALENDAR

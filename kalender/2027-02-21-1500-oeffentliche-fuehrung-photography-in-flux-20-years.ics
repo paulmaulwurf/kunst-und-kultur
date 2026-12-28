@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-21-1500-oeffentliche-fuehrung-photography-in-flux-20-years@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270221T140000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T160000Z
+SUMMARY:Öffentliche Führung: Photography in Flux. 20 Years C/O Berlin T
+ alent Award
+LOCATION:Alexander Tutsek-Stiftung\, Georg-Muche-Str. 4\, 80807 München
+DESCRIPTION:Mit Sophia Holzmann\nhttps://openart-munich.de/veranstaltung/
+ photography-in-flux-20-years-c-o-berlin-talent-award-13/
+URL:https://openart-munich.de/veranstaltung/photography-in-flux-20-years-
+ c-o-berlin-talent-award-13/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1800-vernissage-find-prints-find-your-taste@kunst-und-kult
+ ur-muenchen
+DTSTAMP:20270114T170000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T200000Z
+SUMMARY:Vernissage: Find prints – find your taste
+LOCATION:Braun-Falco Galerie\, Nymphenburger Str. 22\, 80335 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/find-prints-find-your
+ -taste/
+URL:https://openart-munich.de/veranstaltung/find-prints-find-your-taste/
+END:VEVENT
+END:VCALENDAR

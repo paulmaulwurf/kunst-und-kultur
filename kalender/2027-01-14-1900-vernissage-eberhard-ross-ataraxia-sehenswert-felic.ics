@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1900-vernissage-eberhard-ross-ataraxia-sehenswert-felic@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270114T180000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T203000Z
+SUMMARY:Vernissage: Eberhard Ross • Ataraxia *sehenswert Felicithas Arn
+ dt – 10th Anniversary Galerie Fenna Wehlau
+LOCATION:Galerie Fenna Wehlau\, Amalienstr. 24\, 80333 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/eberhard-ross-ataraxi
+ a-sehenswert-felicithas-arndt-10th-anniversary-galerie-fenna-wehlau/
+URL:https://openart-munich.de/veranstaltung/eberhard-ross-ataraxia-sehens
+ wert-felicithas-arndt-10th-anniversary-galerie-fenna-wehlau/
+END:VEVENT
+END:VCALENDAR

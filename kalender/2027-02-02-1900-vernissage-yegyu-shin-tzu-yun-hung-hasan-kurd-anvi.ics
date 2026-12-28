@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-02-1900-vernissage-yegyu-shin-tzu-yun-hung-hasan-kurd-anvi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270202T180000Z
+DTSTART:20270202T180000Z
+DTEND:20270202T200000Z
+SUMMARY:Vernissage: Yegyu Shin\, Tzu-Yun Hung\, Hasan Kurd\, Anvita Jain
+LOCATION:Kunstarkaden\, Sparkassenstr. 3\, 80331 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/yegyu-shin-tzu-yun-hu
+ ng-hasan-kurd-anvita-jain/
+URL:https://openart-munich.de/veranstaltung/yegyu-shin-tzu-yun-hung-hasan
+ -kurd-anvita-jain/
+END:VEVENT
+END:VCALENDAR

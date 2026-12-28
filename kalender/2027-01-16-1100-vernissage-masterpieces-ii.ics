@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-16-1100-vernissage-masterpieces-ii@kunst-und-kultur-muenchen
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T130000Z
+SUMMARY:Vernissage: Masterpieces II
+LOCATION:Gudrun Spielvogel Galerie & Edition\, Maximilianstr. 45\, 80538 
+ München
+DESCRIPTION:https://openart-munich.de/veranstaltung/masterpieces-ii/
+URL:https://openart-munich.de/veranstaltung/masterpieces-ii/
+END:VEVENT
+END:VCALENDAR

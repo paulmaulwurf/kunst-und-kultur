@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-1900-vernissage-celia-mendoza-gertraud-platschek-guenth@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T190000Z
+SUMMARY:Vernissage: Celia Mendoza\, Gertraud Platschek\, Günther Witzema
+ nn – BEHIND THE CURTAIN
+LOCATION:konsum163 – contemporary\, Schellingstr. 52\, 80799 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/celia-mendoza-gertrau
+ d-platschek-guenther-witzemann-behind-the-curtain/
+URL:https://openart-munich.de/veranstaltung/celia-mendoza-gertraud-platsc
+ hek-guenther-witzemann-behind-the-curtain/
+END:VEVENT
+END:VCALENDAR

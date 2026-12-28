@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-04-1900-vernissage-diplom-2027-absolventinnen-m-w-d-der-fr@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270204T180000Z
+DTSTART:20270204T180000Z
+DTEND:20270204T210000Z
+SUMMARY:Vernissage: DIPLOM 2027 – Absolventinnen (m/w/d) der Freien Kun
+ st
+LOCATION:Akademie der Bildenden Künste\, Akademiestr. 2\, 80799 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/diplom-2027-absolvent
+ innen-m-w-d-der-freien-kunst/
+URL:https://openart-munich.de/veranstaltung/diplom-2027-absolventinnen-m-
+ w-d-der-freien-kunst/
+END:VEVENT
+END:VCALENDAR

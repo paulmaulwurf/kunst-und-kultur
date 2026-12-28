@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-24-1900-impulsvortrag-und-gespraech-uhpa-ueberwintert-im-e@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270224T180000Z
+DTSTART:20270224T180000Z
+DTEND:20270224T210000Z
+SUMMARY:Impulsvortrag und Gespräch: UHPA überwintert im ersten Basislag
+ er – Ein Projekt von Judith Egger
+LOCATION:MaximiliansForum\, Maximilianstr. 38 (Unterführung Maximilianst
+ r. / Altstadtring)\, 80539 München
+DESCRIPTION:Impulsvortrag und Gespräch mit Judith Egger\, Lena Reitschus
+ ter (Kunst-und Kulturwissenschaftlerin und freie Filmproduzentin) und Mi
+ chael Schloter (Technische Universität München) über biologische Wech
+ selwirkungen\, vernetzte Lebensgemeinschaften und die Ideengeschichte de
+ s „Holobionten“-Begriffs · Von Organismen zu Interaktionen – der 
+ Holobiont als neues biologisches Denkmodell? Mit einer holobiontische Ei
+ nstimmungen durch den Köşk Chor.\nhttps://openart-munich.de/veranstalt
+ ung/uhpa-ueberwintert-im-ersten-basislager-ein-projekt-von-judith-egger-
+ 3/
+URL:https://openart-munich.de/veranstaltung/uhpa-ueberwintert-im-ersten-b
+ asislager-ein-projekt-von-judith-egger-3/
+END:VEVENT
+END:VCALENDAR

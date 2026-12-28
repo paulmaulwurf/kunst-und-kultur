@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-26-1800-vortrag-ein-rotabend-fuer-rupprecht-geiger@kunst-und-
+ kultur-muenchen
+DTSTAMP:20270126T170000Z
+DTSTART:20270126T170000Z
+DTEND:20270126T200000Z
+SUMMARY:Vortrag: Ein ROTabend für Rupprecht Geiger
+LOCATION:Archiv Geiger\, Muttenthalerstr. 26\, 81477 München
+DESCRIPTION:mit Anmeldung\nhttps://openart-munich.de/veranstaltung/ein-ro
+ tabend-fuer-rupprecht-geiger/
+URL:https://openart-munich.de/veranstaltung/ein-rotabend-fuer-rupprecht-g
+ eiger/
+END:VEVENT
+END:VCALENDAR

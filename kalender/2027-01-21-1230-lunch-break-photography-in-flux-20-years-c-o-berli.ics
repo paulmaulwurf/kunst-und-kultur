@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1230-lunch-break-photography-in-flux-20-years-c-o-berli@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270121T113000Z
+DTSTART:20270121T113000Z
+DTEND:20270121T130000Z
+SUMMARY:Lunch Break: Photography in Flux. 20 Years C/O Berlin Talent Awar
+ d
+LOCATION:Alexander Tutsek-Stiftung\, Georg-Muche-Str. 4\, 80807 München
+DESCRIPTION:We don't need no education! Die Schule in Karolina Wojtas Bil
+ derwelt mit Dr. Sally Oey\nhttps://openart-munich.de/veranstaltung/photo
+ graphy-in-flux-20-years-c-o-berlin-talent-award-8/
+URL:https://openart-munich.de/veranstaltung/photography-in-flux-20-years-
+ c-o-berlin-talent-award-8/
+END:VEVENT
+END:VCALENDAR

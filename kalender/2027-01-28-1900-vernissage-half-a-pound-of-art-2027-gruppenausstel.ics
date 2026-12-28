@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-28-1900-vernissage-half-a-pound-of-art-2027-gruppenausstel@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270128T180000Z
+DTSTART:20270128T180000Z
+DTEND:20270128T210000Z
+SUMMARY:Vernissage: HALF A POUND OF ART 2027 – Gruppenausstellung
+LOCATION:Gallery Stephan Stumpf\, Schleißheimerstraße 44\, 80333 Münch
+ en
+DESCRIPTION:https://openart-munich.de/veranstaltung/half-a-pound-of-art-2
+ 027-gruppenausstellung/
+URL:https://openart-munich.de/veranstaltung/half-a-pound-of-art-2027-grup
+ penausstellung/
+END:VEVENT
+END:VCALENDAR

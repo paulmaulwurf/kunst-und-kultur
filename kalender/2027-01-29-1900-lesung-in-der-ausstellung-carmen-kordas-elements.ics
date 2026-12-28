@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-1900-lesung-in-der-ausstellung-carmen-kordas-elements@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270129T180000Z
+DTSTART:20270129T180000Z
+DTEND:20270129T200000Z
+SUMMARY:Lesung: in der Ausstellung Carmen Kordas – ELEMENTS
+LOCATION:Galerie arToxin\, Kirchenstr. 23\, 81675 München
+DESCRIPTION:Mit Martin Pfisterer und Dimitri Hartmann\nhttps://openart-mu
+ nich.de/veranstaltung/in-der-ausstellung-carmen-kordas-elements/
+URL:https://openart-munich.de/veranstaltung/in-der-ausstellung-carmen-kor
+ das-elements/
+END:VEVENT
+END:VCALENDAR

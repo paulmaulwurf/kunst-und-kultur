@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-29-1830-buch-premiere-lesung-krimispass@kunst-und-kultur-muen
+ chen
+DTSTAMP:20270129T173000Z
+DTSTART:20270129T173000Z
+DTEND:20270129T200000Z
+SUMMARY:Buch-Premiere & Lesung: KRIMISPASS
+LOCATION:Galerie am Hofgarten München\, Galeriestr. 6a\, 80539 München
+DESCRIPTION:Anna Schneider stellt exklusiv ihren 7. "Grenzfall" »Die Wut
+  in seinem Blick« vor. Buch-Premiere · max. 40 Personen · Lesung & ei
+ n Glas Cremant · Eintritt: 25 €\n25 €\nhttps://openart-munich.de/ve
+ ranstaltung/krimispass/
+URL:https://openart-munich.de/veranstaltung/krimispass/
+END:VEVENT
+END:VCALENDAR

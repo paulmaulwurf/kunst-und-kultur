@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-14-1800-talk-ap-ro-photography-in-flux-20-years-c-o-berlin@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270114T170000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T190000Z
+SUMMARY:Talk & Apéro: Photography in Flux. 20 Years C/O Berlin Talent Aw
+ ard
+LOCATION:Alexander Tutsek-Stiftung\, Georg-Muche-Str. 4\, 80807 München
+DESCRIPTION:Talent in Flux – In Kooperation mit Der Greif mit Katrin Ba
+ uer\, Anna Ehrenstein\, Veronika Epple und Tobias Zielony Moderation: Dr
+ . Caroline von Courten\nhttps://openart-munich.de/veranstaltung/photogra
+ phy-in-flux-20-years-c-o-berlin-talent-award-6/
+URL:https://openart-munich.de/veranstaltung/photography-in-flux-20-years-
+ c-o-berlin-talent-award-6/
+END:VEVENT
+END:VCALENDAR

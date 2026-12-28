@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-03-1800-vernissage-play-it-again-gruppenausstellung@kunst-und
+ -kultur-muenchen
+DTSTAMP:20270203T170000Z
+DTSTART:20270203T170000Z
+DTEND:20270203T200000Z
+SUMMARY:Vernissage: PLAY IT AGAIN – Gruppenausstellung
+LOCATION:Galerie Andreas Binder\, Knöbelstr. 27\, 80538 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/play-it-again-gruppen
+ ausstellung/
+URL:https://openart-munich.de/veranstaltung/play-it-again-gruppenausstell
+ ung/
+END:VEVENT
+END:VCALENDAR

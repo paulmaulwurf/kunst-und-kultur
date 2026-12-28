@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-29-1500-oeffentliche-fuehrung@kunst-und-kultur-muenchen
+DTSTAMP:20261229T140000Z
+DTSTART:20261229T140000Z
+DTEND:20261229T160000Z
+SUMMARY:Öffentliche Führung
+LOCATION:Archiv Geiger\, Muttenthalerstr. 26\, 81477 München
+DESCRIPTION:mit Anmeldung. Weitere Informationen und Buchung unter www.ar
+ chiv-geiger.de · mit Anmeldung\nhttps://openart-munich.de/veranstaltung
+ /oeffentliche-fuehrung-2/
+URL:https://openart-munich.de/veranstaltung/oeffentliche-fuehrung-2/
+END:VEVENT
+END:VCALENDAR

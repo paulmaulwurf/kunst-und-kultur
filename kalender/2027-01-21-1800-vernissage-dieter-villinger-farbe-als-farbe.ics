@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1800-vernissage-dieter-villinger-farbe-als-farbe@kunst-und
+ -kultur-muenchen
+DTSTAMP:20270121T170000Z
+DTSTART:20270121T170000Z
+DTEND:20270121T200000Z
+SUMMARY:Vernissage: Dieter Villinger – Farbe als Farbe
+LOCATION:Galerie Tanit\, Reisingerstr. 6 / Rgb.\, 80337 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/dieter-villinger/
+URL:https://openart-munich.de/veranstaltung/dieter-villinger/
+END:VEVENT
+END:VCALENDAR

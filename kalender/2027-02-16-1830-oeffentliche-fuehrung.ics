@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-16-1830-oeffentliche-fuehrung@kunst-und-kultur-muenchen
+DTSTAMP:20270216T173000Z
+DTSTART:20270216T173000Z
+DTEND:20270216T190000Z
+SUMMARY:Öffentliche Führung
+LOCATION:Archiv Geiger\, Muttenthalerstr. 26\, 81477 München
+DESCRIPTION:https://openart-munich.de/veranstaltung/oeffentliche-fuehrung
+ /
+URL:https://openart-munich.de/veranstaltung/oeffentliche-fuehrung/
+END:VEVENT
+END:VCALENDAR

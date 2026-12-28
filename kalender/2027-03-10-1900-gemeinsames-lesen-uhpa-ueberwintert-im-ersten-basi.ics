@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-10-1900-gemeinsames-lesen-uhpa-ueberwintert-im-ersten-basi@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270310T180000Z
+DTSTART:20270310T180000Z
+DTEND:20270310T210000Z
+SUMMARY:Gemeinsames Lesen: UHPA überwintert im ersten Basislager – Ein
+  Projekt von Judith Egger
+LOCATION:MaximiliansForum\, Maximilianstr. 38 (Unterführung Maximilianst
+ r. / Altstadtring)\, 80539 München
+DESCRIPTION:Mit mit der feral reading group\, ins Geflecht mit Bäumen\, 
+ Pilzen und Buchstaben gehen und lauschen\, schauen\, schnorcheln\, strud
+ eln.\nhttps://openart-munich.de/veranstaltung/uhpa-ueberwintert-im-erste
+ n-basislager-ein-projekt-von-judith-egger-4/
+URL:https://openart-munich.de/veranstaltung/uhpa-ueberwintert-im-ersten-b
+ asislager-ein-projekt-von-judith-egger-4/
+END:VEVENT
+END:VCALENDAR
