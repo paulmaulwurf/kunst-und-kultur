@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1900-gespraechsperformance-living-archive@kunst-und-kultur
+ -muenchen
+DTSTAMP:20270121T180000Z
+DTSTART:20270121T180000Z
+DTEND:20270121T190000Z
+SUMMARY:Gesprächsperformance: Living Archive
+LOCATION:DG Kunstraum\, Finkenstraße 4\, 80333 München
+DESCRIPTION:Mit Ruth Geiersberger und Benita Meißner\nEnde nicht angegeb
+ en\nhttps://www.dg-kunstraum.de/ruth-geiersberge-living-archive-donnerst
+ ag-21-januar-2027-19-uhr/
+URL:https://www.dg-kunstraum.de/ruth-geiersberge-living-archive-donnersta
+ g-21-januar-2027-19-uhr/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-30-1900-podiumsdiskussion-periphere-orte-der-kunstkritik@kuns
+ t-und-kultur-muenchen
+DTSTAMP:20270130T180000Z
+DTSTART:20270130T180000Z
+DTEND:20270130T193000Z
+SUMMARY:Podiumsdiskussion: (Periphere) Orte der Kunstkritik
+LOCATION:Lenbachhaus\, Luisenstraße 33\, 80333 München
+DESCRIPTION:Mit Anke Dyes\, Annika Wind und Axel Lapp\nAnmeldung erbeten\
+ nEintritt frei\nhttps://www.lenbachhaus.de/besuchen/kalender/termin/peri
+ phere-orte-der-kunstkritik-19218
+URL:https://www.lenbachhaus.de/besuchen/kalender/termin/periphere-orte-de
+ r-kunstkritik-19218
+END:VEVENT
+END:VCALENDAR

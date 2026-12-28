@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-1300-finissage-human-und-menschlich-die-regulierte-vert@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270110T120000Z
+DTSTART:20270110T120000Z
+DTEND:20270110T170000Z
+SUMMARY:Finissage: Human und menschlich…? Die regulierte Vertreibung de
+ r Sudetendeutschen
+LOCATION:Sudetendeutsches Museum\, Hochstraße 10\, 81669 München
+DESCRIPTION:Kuratorenführungen um 13 und 17 Uhr\nEintritt frei\nhttps://
+ www.sudetendeutsches-museum.de/veranstaltungskalender/finissage-human/
+URL:https://www.sudetendeutsches-museum.de/veranstaltungskalender/finissa
+ ge-human/
+END:VEVENT
+END:VCALENDAR

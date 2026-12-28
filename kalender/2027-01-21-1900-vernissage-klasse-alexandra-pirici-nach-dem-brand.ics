@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-21-1900-vernissage-klasse-alexandra-pirici-nach-dem-brand@kun
+ st-und-kultur-muenchen
+DTSTAMP:20270121T180000Z
+DTSTART:20270121T180000Z
+DTEND:20270121T190000Z
+SUMMARY:Vernissage: Klasse Alexandra Pirici. Nach dem Brand\, kümmer dic
+ h um die Geister
+LOCATION:Kunstpavillon\, Sophienstraße 7a\, 80333 München
+DESCRIPTION:Ende nicht angegeben\nhttps://www.kunstpavillon.org/programm/
+ klasse-alexandra-pirici-2/
+URL:https://www.kunstpavillon.org/programm/klasse-alexandra-pirici-2/
+END:VEVENT
+END:VCALENDAR

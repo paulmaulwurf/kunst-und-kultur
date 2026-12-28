@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kunst und Kultur Muenchen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-22-1900-vernissage-an-infinitely-dark-legacy-die-faschisti@ku
+ nst-und-kultur-muenchen
+DTSTAMP:20270122T180000Z
+DTSTART:20270122T180000Z
+DTEND:20270122T190000Z
+SUMMARY:Vernissage: An Infinitely Dark Legacy. Die faschistischen Wurzeln
+  der modernen Raumfahrt
+LOCATION:Amerikahaus\, Karolinenplatz 3\, 80333 München
+DESCRIPTION:Mit Lewis Bush und Jens Temmen\nAnmeldung erbeten\nEintritt f
+ rei\nEnde nicht angegeben\nhttps://www.amerikahaus.de/ausstellungen-und-
+ veranstaltungen/2027-01-22-vernissage-an-infinitely-dark-legacy-die-fasc
+ histischen-wurzeln-der-modernen-raumfahrt
+URL:https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/2027-01-
+ 22-vernissage-an-infinitely-dark-legacy-die-faschistischen-wurzeln-der-m
+ odernen-raumfahrt
+END:VEVENT
+END:VCALENDAR
