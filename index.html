@@ -38,7 +38,7 @@ a{color:var(--blue)}
 <header><div class="in"><h1>Kunst und Kultur München</h1></div></header>
 <nav aria-label="Ansicht"><div class="in" id="nav"><button data-s="highlights">Highlights</button><button data-s="termine">Alle Termine</button><button data-s="museen">Museen</button></div></nav>
 <main class="in">
-<div id="tools" class="f"><input id="q" type="search" placeholder="Thema oder Person suchen" aria-label="Thema oder Person suchen"><select id="house" aria-label="Museum"></select><button id="eve" aria-pressed="false">Nur abends</button></div>
+<div id="tools" class="f"><input id="q" type="search" placeholder="Thema, Person, Haus" aria-label="Thema, Person oder Haus suchen"><select id="house" aria-label="Museum"></select><button id="eve" aria-pressed="false">Nur abends</button></div>
 <div id="list"></div>
 <section id="shows"><h2>Ausstellungen in kleineren Häusern und Galerien</h2><div id="aus"></div></section>
 <section id="weekly"><h2>Jede Woche</h2><div id="reg"></div></section>
@@ -511,14 +511,15 @@ const dt=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},fmt=(d,o)=>d.to
 const link=(u,t)=>`<a class="t" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 const up=E.filter(e=>e.d>=today),views=['highlights','termine','museen'];
 const price=c=>c=='B'?'':c=='A'?'Eintritt frei':c;
-$('house').innerHTML='<option value="">Alle Museen</option><optgroup label="Kategorien"><option value="#v">Vernissagen</option><option value="#g">Galerien</option><option value="#a">Ausstellungen</option><option value="#w">Jede Woche</option></optgroup><optgroup label="Museen">'+[...new Set(up.filter(e=>!e.a).map(e=>e.h))].sort((a,b)=>a.localeCompare(b,'de')).map(x=>`<option>${esc(x)}</option>`).join('')+'</optgroup>';
+const GROSS=['Abgussmuseum','Ägyptisches Museum','Alte Pinakothek','Antikensammlungen','Archäologische Staatssammlung','Bayerisches Nationalmuseum','Glyptothek','Haus der Kunst','Jüdisches Museum','Kunsthalle München','Lenbachhaus','Literaturhaus','Monacensia','Münchner Stadtmuseum','Museum Brandhorst','Museum Fünf Kontinente','NS-Dokumentationszentrum','Pinakothek der Moderne','Sammlung Schack','Villa Stuck','Zentralinstitut für Kunstgeschichte'],klein=e=>!e.a&&!GROSS.includes(e.h);
+$('house').innerHTML='<option value="">Alle Museen</option><optgroup label="Kategorien"><option value="#v">Vernissagen</option><option value="#g">Galerien</option><option value="#k">Kleinere Häuser</option><option value="#a">Ausstellungen</option><option value="#w">Jede Woche</option></optgroup><optgroup label="Museen">'+[...new Set(up.filter(e=>!e.a&&!klein(e)).map(e=>e.h))].sort((a,b)=>a.localeCompare(b,'de')).map(x=>`<option>${esc(x)}</option>`).join('')+'</optgroup>';
 const row=e=>`<div class="ev"><div>${e.u?link(e.u,e.x):`<span class="t">${esc(e.x)}</span>`}<p class="m">${e.t}${e.e?'–'+e.e:''} Uhr, ${esc(e.h)}</p>${e.w?`<p class="m">Mit ${esc(e.w)}</p>`:''}${e.n?`<p class="m">${esc(e.n)}</p>`:''}${price(e.c)?`<p class="m">${esc(price(e.c))}</p>`:''}${e.g?`<p class="why">${esc(e.g)}</p>`:''}</div>${e.i?`<a class="cal" href="${esc(e.i)}" title="In den Kalender" aria-label="In den Kalender: ${esc(e.x)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg></a>`:''}</div>`;
 function draw(){
  const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'highlights',all=v=='termine';
  document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==v));
  $('tools').hidden=!all;$('mus').hidden=v!='museen';
  const q=$('q').value.trim().toLowerCase(),h=$('house').value,ev=$('eve').getAttribute('aria-pressed')=='true',has=s=>!q||s.join(' ').toLowerCase().includes(q);
- const L=up.filter(e=>all?(!h||(h=='#v'?/^Vernissage/.test(e.x):h=='#g'?e.a:e.h==h))&&(!ev||e.t>='17:00')&&(!q||[e.x,e.h,e.w,e.n,e.g].join(' ').toLowerCase().includes(q)):e.g);
+ const L=up.filter(e=>all?(!h||(h=='#v'?/^Vernissage/.test(e.x):h=='#g'?e.a:h=='#k'?klein(e):e.h==h))&&(!ev||e.t>='17:00')&&(!q||[e.x,e.h,e.w,e.n,e.g].join(' ').toLowerCase().includes(q)):e.g);
  let w='',p='',o='';for(const e of L){const k=fmt(dt(e.d),{month:'long',year:'numeric'});if(e.d!=p){if(p)o+='</div></div>';if(k!=w)o+=`<h2>${k}</h2>`;o+=`<div class="day"><div class="date"><b>${dt(e.d).getDate()}</b>${fmt(dt(e.d),{weekday:'short'})}</div><div>`;w=k;p=e.d}o+=row(e)}if(p)o+='</div></div>';
  $('list').innerHTML=o||'<p>Keine passenden Termine.</p>';
  const S=A.filter(r=>r[1]>=today&&has(r)).sort((a,b)=>(a[0]>today)-(b[0]>today)||(a[0]>today?a[0].localeCompare(b[0]):a[1].localeCompare(b[1]))),W=R.filter(has),open=all&&!h&&!ev;
